@@ -93,7 +93,7 @@ Sorted by deployment date. Click a DEX for its full address list. 🔑 — subgr
 
 ## Init code hashes
 
-The `POOL_INIT_CODE_HASH` used to compute pool addresses off-chain via CREATE2 (`poolDeployer` + `keccak256(token0, token1)` for standard pools; custom pool deployers add the deployer address to the salt in Integral). Deployments built from the same bytecode share a hash.
+Compute the pool address off-chain with `keccak256(0xff ++ poolDeployer ++ salt ++ POOL_INIT_CODE_HASH)[12:]`, where `++` concatenates bytes. Sort token addresses so `token0 < token1`. For standard pools, the salt is `keccak256(abi.encode(token0, token1))`. For Integral custom pools, it is `keccak256(abi.encode(deployer, token0, token1))`, where `deployer` is the custom pool deployer.
 
 | Init code hash | Algebra | Used by |
 |----------------|---------|---------|
@@ -921,7 +921,7 @@ Algebra **1.9** · deployed 2024-04-09
 
 ## Using the data
 
-### Schema
+### Example entry
 
 ```jsonc
 {
@@ -935,10 +935,10 @@ Algebra **1.9** · deployed 2024-04-09
     "factory": "0x…",
     "swapRouter": "0x…",
     "quoter": "0x…",
-    "quoterV2": "0x…" | null,
-    "customPoolDeployers": ["0x…"] | null
+    "quoterV2": null,               // or a contract address
+    "customPoolDeployers": null     // or an array of contract addresses
   },
-  "subgraph": "https://…" | null      // <API_KEY> = your The Graph key
+  "subgraph": null                  // or a URL, with <API_KEY> for The Graph gateway
 }
 ```
 
@@ -947,7 +947,7 @@ Algebra **1.9** · deployed 2024-04-09
 Fetch the raw file:
 
 ```bash
-curl -s https://raw.githubusercontent.com/<org>/algebra-integrations/main/algebra-dexes.json
+curl -fsSL https://raw.githubusercontent.com/cryptoalgebra/algebra-integrations/main/algebra-dexes.json
 ```
 
 All factories on one network with `jq`:
@@ -970,7 +970,9 @@ Python:
 import json
 
 dexes = json.load(open("algebra-dexes.json"))
-by_factory = {d["addresses"]["factory"].lower(): d for d in dexes}
+by_factory = {
+    (d["network"], d["addresses"]["factory"].lower()): d for d in dexes
+}
 ```
 
 ## Contributing

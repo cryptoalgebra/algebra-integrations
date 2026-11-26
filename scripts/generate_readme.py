@@ -143,10 +143,12 @@ def render(dexes):
     w("## Init code hashes")
     w("")
     w(
-        "The `POOL_INIT_CODE_HASH` used to compute pool addresses off-chain via CREATE2 "
-        "(`poolDeployer` + `keccak256(token0, token1)` for standard pools; custom pool "
-        "deployers add the deployer address to the salt in Integral). Deployments built "
-        "from the same bytecode share a hash."
+        "Compute the pool address off-chain with "
+        "`keccak256(0xff ++ poolDeployer ++ salt ++ POOL_INIT_CODE_HASH)[12:]`, "
+        "where `++` concatenates bytes. Sort token addresses so `token0 < token1`. "
+        "For standard pools, the salt is `keccak256(abi.encode(token0, token1))`. "
+        "For Integral custom pools, it is `keccak256(abi.encode(deployer, token0, token1))`, "
+        "where `deployer` is the custom pool deployer."
     )
     w("")
     by_hash = OrderedDict()
@@ -203,7 +205,7 @@ def render(dexes):
     # ---------- usage ----------
     w("## Using the data")
     w("")
-    w("### Schema")
+    w("### Example entry")
     w("")
     w("```jsonc")
     w("{")
@@ -217,10 +219,10 @@ def render(dexes):
     w('    "factory": "0x…",')
     w('    "swapRouter": "0x…",')
     w('    "quoter": "0x…",')
-    w('    "quoterV2": "0x…" | null,')
-    w('    "customPoolDeployers": ["0x…"] | null')
+    w('    "quoterV2": null,               // or a contract address')
+    w('    "customPoolDeployers": null     // or an array of contract addresses')
     w("  },")
-    w('  "subgraph": "https://…" | null      // <API_KEY> = your The Graph key')
+    w('  "subgraph": null                  // or a URL, with <API_KEY> for The Graph gateway')
     w("}")
     w("```")
     w("")
@@ -230,7 +232,8 @@ def render(dexes):
     w("")
     w("```bash")
     w(
-        "curl -s https://raw.githubusercontent.com/<org>/algebra-integrations/main/algebra-dexes.json"
+        "curl -fsSL https://raw.githubusercontent.com/cryptoalgebra/"
+        "algebra-integrations/main/algebra-dexes.json"
     )
     w("```")
     w("")
@@ -257,7 +260,9 @@ def render(dexes):
     w("import json")
     w("")
     w('dexes = json.load(open("algebra-dexes.json"))')
-    w('by_factory = {d["addresses"]["factory"].lower(): d for d in dexes}')
+    w("by_factory = {")
+    w('    (d["network"], d["addresses"]["factory"].lower()): d for d in dexes')
+    w("}")
     w("```")
     w("")
 
