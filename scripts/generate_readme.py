@@ -170,14 +170,10 @@ def render(dexes):
     w("| Module | Deployments | Used by |")
     w("|--------|:-----------:|---------|")
     for m, count in sorted(modules.items(), key=lambda kv: (-kv[1], kv[0])):
-        with_m = [d for d in dexes if m in d["defaultPluginModules"]]
-        without_m = [d for d in dexes if m not in d["defaultPluginModules"]]
-        if not without_m:
+        if count == len(dexes):
             users = "_all_"
-        elif len(without_m) < len(with_m) / 2:
-            users = "_all except_ " + ", ".join(ref(d) for d in without_m)
         else:
-            users = ", ".join(ref(d) for d in with_m)
+            users = ", ".join(ref(d) for d in dexes if m in d["defaultPluginModules"])
         w(f"| {m} | {count} | {users} |")
     w("")
 
