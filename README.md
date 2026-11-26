@@ -1,23 +1,22 @@
 # Algebra Integrations
 
-Registry of DEXes built on [Algebra](https://algebra.finance) — core contract addresses, pool init code hashes, plugin modules and subgraph endpoints, in one machine-readable file.
+Registry of active DEXes built on [Algebra](https://algebra.finance) — core contract addresses, pool init code hashes and subgraph endpoints, in one machine-readable file.
 
-**40** deployments · **29** protocols · **23** networks · **8** Algebra versions
+**40** deployments · **29** protocols · **23** networks · **7** Algebra versions
 
 > [!NOTE]
 > The source of truth is [`algebra-dexes.json`](./algebra-dexes.json). This README is generated from it by [`scripts/generate_readme.py`](./scripts/generate_readme.py) — edit the JSON, then regenerate.
 
 ## Contents
 
-- [All deployments](#all-deployments)
+- [Deployments](#deployments)
 - [Networks](#networks)
 - [Init code hashes](#init-code-hashes)
-- [Plugin modules](#plugin-modules)
 - [Deployment details](#deployment-details)
 - [Using the data](#using-the-data)
 - [Contributing](#contributing)
 
-## All deployments
+## Deployments
 
 Sorted by deployment date. Click a DEX for its full address list. 🔑 — subgraph requires a The Graph API key.
 
@@ -28,14 +27,14 @@ Sorted by deployment date. Click a DEX for its full address list. 🔑 — subgr
 | 3 | [Thena](#thena-bsc) | BSC | 1.0 | 2023-02-27 | `0x306F06C147f064A010530292A1EB6737c3e378e4` | The Graph 🔑 |
 | 4 | [Camelot](#camelot-arbitrum) | Arbitrum | 1.9 | 2023-06-14 | `0x1a3c9B1d2F0529D97f2afC5136Cc23e58f1FD35B` | The Graph 🔑 |
 | 5 | [Lynex](#lynex-linea) | Linea | 1.9 | 2023-08-07 | `0x622b2c98123D303ae067DB4925CD6282B3A08D0F` | The Graph 🔑 |
-| 6 | [Swapr](#swapr-gnosis) | Gnosis | 1.9 | 2023-09-22 | `0xa0864cca6e114013ab0e27cbd5b6f4c8947da766` | The Graph 🔑 |
+| 6 | [Swapr](#swapr-gnosis) | Gnosis | 1.9 | 2023-09-22 | `0xA0864cCA6E114013AB0e27cbd5B6f4c8947da766` | The Graph 🔑 |
 | 7 | [Swapsicle](#swapsicle-telos) | Telos | Integral 1.0 | 2023-09-25 | `0xA09BAbf9A48003ae9b9333966a8Bda94d820D0d9` | [0xGraph](https://api.telos.0xgraph.xyz/api/public/f59149ee-c99a-41d0-afe4-1c86170a98b0/subgraphs/swapsicle/analytics/prod/gn) |
 | 8 | [Swapsicle](#swapsicle-mantle) | Mantle | Integral 1.0 | 2023-09-25 | `0xC848bc597903B4200b9427a3d7F61e3FF0553913` | [Self-hosted](https://subgraph-api.mantle.xyz/subgraphs/name/cryptoalgebra/analytics) |
 | 9 | [Hercules](#hercules-metis) | Metis | 1.9 | 2023-10-03 | `0xC5BfA92f27dF36d268422EE314a1387bB5ffB06A` | [0xGraph](https://metisapi.0xgraph.xyz/api/public/067888d1-9438-4662-8f3e-4a65bbd440ba/subgraphs/cryptoalgebra/analytics-v2/v0.0.1/gn) |
 | 10 | [QuickSwap](#quickswap-xlayer) | xLayer | 1.9 | 2024-04-09 | `0xd2480162Aa7F02Ead7BF4C127465446150D58452` | [The Graph Studio](https://api.studio.thegraph.com/query/44554/qs-xlayer-v3/version/latest) |
-| 11 | [Molten](#molten-core-dao) | Core DAO | Integral 1.0 | 2024-07-10 | `0x74efe55bea4988e7d92d03efd8ddb8bf8b7bd597` | [Self-hosted](https://thegraph.coredao.org/subgraphs/name/glyph/analytics) |
-| 12 | [Swapsicle](#swapsicle-taiko) | Taiko | Integral 1.0 | 2024-08-29 | `0xba90fc740a95a6997306255853959bb284cb748a` | [Goldsky](https://api.goldsky.com/api/public/project_clr6mlufzbtuy01vd012wgt5k/subgraphs/swapsicle-analytics-taiko/prod/gn) |
-| 13 | [Thena Integral](#thena-integral-bsc) | BSC | Integral 1.2 | 2024-11-18 | `0x30055f87716d3dfd0e5198c27024481099fb4a98` | The Graph 🔑 |
+| 11 | [Molten](#molten-core-dao) | Core DAO | Integral 1.0 | 2024-07-10 | `0x74EfE55beA4988e7D92D03EFd8ddB8BF8b7bD597` | [Self-hosted](https://thegraph.coredao.org/subgraphs/name/glyph/analytics) |
+| 12 | [Swapsicle](#swapsicle-taiko) | Taiko | Integral 1.0 | 2024-08-29 | `0xBa90FC740a95A6997306255853959Bb284cb748a` | [Goldsky](https://api.goldsky.com/api/public/project_clr6mlufzbtuy01vd012wgt5k/subgraphs/swapsicle-analytics-taiko/prod/gn) |
+| 13 | [Thena Integral](#thena-integral-bsc) | BSC | Integral 1.2 | 2024-11-18 | `0x30055F87716d3DFD0E5198C27024481099fB4A98` | The Graph 🔑 |
 | 14 | [Swapx](#swapx-sonic) | Sonic | Integral 1.0 | 2024-12-24 | `0x8121a3F8c4176E9765deEa0B95FA2BDfD3016794` | The Graph 🔑 |
 | 15 | [W-DEX](#w-dex-polygon) | Polygon | Integral 1.2 | 2024-12-25 | `0x215fDE4B415B9Ce21DEE6CAcEfc27Aa92441C4AA` | The Graph 🔑 |
 | 16 | [Henjin](#henjin-base) | Base | Integral 1.1 | 2025-01-09 | `0x4963818c35d5793D771bf8091c750b5A71eD101b` | [Goldsky](https://api.goldsky.com/api/public/project_clvwe2yydw1n701uh6yple20i/subgraphs/henjinai-base-info/1.0.3/gn) |
@@ -44,16 +43,16 @@ Sorted by deployment date. Click a DEX for its full address list. 🔑 — subgr
 | 19 | [Thirdfy](#thirdfy-base) | Base | Integral 1.2 | 2025-03-07 | `0xEFCB993e113ea8197C17c6f4959495929Be0B68e` | The Graph 🔑 |
 | 20 | [QuickSwap V4](#quickswap-v4-base) | Base | Integral 1.2.1 | 2025-05-26 | `0xC5396866754799B9720125B104AE01d935Ab9C7b` | The Graph 🔑 |
 | 21 | [Hydrex](#hydrex-base) | Base | Integral 1.2.1 | 2025-06-16 | `0x36077D39cdC65E1e3FB65810430E5b2c4D5fA29E` | [Self-hosted](https://analytics-subgraph.hydrex.fi/) |
-| 22 | [Blackhole](#blackhole-avalanche) | Avalanche | Integral | 2025-07-04 | `0x512eb749541B7cf294be882D636218c84a5e9E5F` | [Goldsky](https://api.goldsky.com/api/public/project_cm8gyxv0x02qv01uphvy69ey6/subgraphs/poap-subgraph-core/avax-main/gn) |
+| 22 | [Blackhole](#blackhole-avalanche) | Avalanche | Integral 1.2.2 | 2025-07-04 | `0x512eb749541B7cf294be882D636218c84a5e9E5F` | [Goldsky](https://api.goldsky.com/api/public/project_cm8gyxv0x02qv01uphvy69ey6/subgraphs/poap-subgraph-core/avax-main/gn) |
 | 23 | [KittenSwap](#kittenswap-hyperliquid) | Hyperliquid | Integral 1.2.2 | 2025-08-13 | `0x5f95E92c338e6453111Fc55ee66D4AafccE661A7` | [Goldsky](https://api.goldsky.com/api/public/project_cmcxkn8h7pwwc01x30a5e6t39/subgraphs/cl-analytics-prod/v1.0.2/gn) |
 | 24 | [Rooster](#rooster-plume) | Plume | Integral 1.2.2 | 2025-08-16 | `0x1eB9822d5176C88B1d4eec353fa956C896D77Df9` | [Goldsky](https://api.goldsky.com/api/public/project_cmeix03obfpwk012m74ysbe8w/subgraphs/analytics/latest/gn) |
 | 25 | [Camelot AMMv4](#camelot-ammv4-arbitrum) | Arbitrum | Integral 1.2.1 | 2025-10-21 | `0xBefC4b405041c5833f53412fF997ed2f697a2f37` | The Graph 🔑 |
-| 26 | [Nest](#nest-hyperliquid) | Hyperliquid | Integral | 2025-10-30 | `0xF77Bd082c627aA54591cF2f2EaA811fd1AB3b1F3` | [Goldsky](https://api.goldsky.com/api/public/project_cmfl7yikdo9zw01x014ly6v6b/subgraphs/hypenet-nest-algebra/1.0.0/gn) |
+| 26 | [Nest](#nest-hyperliquid) | Hyperliquid | Integral 1.0 | 2025-10-30 | `0xF77Bd082c627aA54591cF2f2EaA811fd1AB3b1F3` | [Goldsky](https://api.goldsky.com/api/public/project_cmfl7yikdo9zw01x014ly6v6b/subgraphs/hypenet-nest-algebra/1.0.0/gn) |
 | 27 | [Cypher](#cypher-ethereum) | Ethereum | Integral 1.2.1 | 2025-11-06 | `0xfb8Ed3485EfA29a0e4bed93351dD51B59fC4b0f0` | The Graph 🔑 |
-| 28 | [Atlantis](#atlantis-monad) | Monad | Integral 1.2.2 | 2025-11-14 | `0x10253594a832f967994b44f33411940533302acb` | [Goldsky](https://api.goldsky.com/api/public/project_cm7el13de8iu101vb81pj6zv5/subgraphs/analytics/v1.0.0/gn) |
+| 28 | [Atlantis](#atlantis-monad) | Monad | Integral 1.2.2 | 2025-11-14 | `0x10253594A832f967994b44f33411940533302ACb` | [Goldsky](https://api.goldsky.com/api/public/project_cm7el13de8iu101vb81pj6zv5/subgraphs/analytics/v1.0.0/gn) |
 | 29 | [Satsuma](#satsuma-citrea) | Citrea | Integral 1.2.2 | 2026-01-16 | `0x10253594A832f967994b44f33411940533302ACb` | — |
 | 30 | [SparkDex](#sparkdex-flare) | Flare | Integral 1.2.2 | 2026-01-26 | `0x805488DaA81c1b9e7C5cE3f1DCeA28F21448EC6A` | [Goldsky](https://api.goldsky.com/api/public/project_cm1tgcbwdqg8b01un9jf4a64o/subgraphs/sparkdex-v4/latest/gn) |
-| 31 | [Supernova](#supernova-ethereum) | Ethereum | Integral | 2026-02-05 | `0x44b7fbd4d87149efa5347c451e74b9fd18e89c55` | [Goldsky](https://api.goldsky.com/api/public/project_cm8gyxv0x02qv01uphvy69ey6/subgraphs/core/algebrasnmainnet/gn) |
+| 31 | [Supernova](#supernova-ethereum) | Ethereum | Integral 1.2.2 | 2026-02-05 | `0x44B7fBd4D87149eFa5347c451E74B9FD18E89c55` | [Goldsky](https://api.goldsky.com/api/public/project_cm8gyxv0x02qv01uphvy69ey6/subgraphs/core/algebrasnmainnet/gn) |
 | 32 | [QuickSwap V4](#quickswap-v4-polygon) | Polygon | Integral 1.2.2 | 2026-04-16 | `0x134c1dBE4860A9cAaf89002574fFe814772D9904` | The Graph 🔑 |
 | 33 | [Sheriff](#sheriff-robinhood) | Robinhood | Integral 1.2.2 | 2026-07-03 | `0x21Fd9aB06cc927E66013e89b045c26b3eDE7bB20` | [Goldsky](https://api.goldsky.com/api/public/project_cmhfvhwp1000mqkp2g91h5ej1/subgraphs/sheriff-ammv4/prod/gn) |
 | 34 | [BrownFi](#brownfi-hemi) | Hemi | Integral 1.2.2 | 2026-07-22 | `0x10253594A832f967994b44f33411940533302ACb` | The Graph 🔑 |
@@ -108,27 +107,10 @@ The `POOL_INIT_CODE_HASH` used to compute pool addresses off-chain via CREATE2 (
 | `0xb3fc09be5eb433d99b1ec89fd8435aaf5ffea75c1879e19028aa2414a14b3c85` | Integral 1.2 | [Thena Integral (BSC)](#thena-integral-bsc), [W-DEX (Polygon)](#w-dex-polygon), [QuickSwap V4 (Soneium)](#quickswap-v4-soneium), [Treble (Base)](#treble-base), [Thirdfy (Base)](#thirdfy-base) |
 | `0x4b9e4a8044ce5695e06fce9421a63b6f5c3db8a561eebb30ea4c775469e36eaf` | Integral 1.1 | [Henjin (Base)](#henjin-base) |
 | `0xa18736c3ee97fe3c96c9428c0cc2a9116facec18e84f95f9da30543f8238a782` | Integral 1.2.1 | [QuickSwap V4 (Base)](#quickswap-v4-base), [Hydrex (Base)](#hydrex-base), [Camelot AMMv4 (Arbitrum)](#camelot-ammv4-arbitrum), [Cypher (Ethereum)](#cypher-ethereum) |
-| `0xeaa3eea3233916c82fe1281a51bd9cde844b7c4673c0714ca0028a57f5634752` | Integral | [Blackhole (Avalanche)](#blackhole-avalanche), [Supernova (Ethereum)](#supernova-ethereum) |
+| `0xeaa3eea3233916c82fe1281a51bd9cde844b7c4673c0714ca0028a57f5634752` | Integral 1.2.2 | [Blackhole (Avalanche)](#blackhole-avalanche), [Supernova (Ethereum)](#supernova-ethereum) |
 | `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` | Integral 1.2.2 | [KittenSwap (Hyperliquid)](#kittenswap-hyperliquid), [Rooster (Plume)](#rooster-plume), [Atlantis (Monad)](#atlantis-monad), [Satsuma (Citrea)](#satsuma-citrea), [QuickSwap V4 (Polygon)](#quickswap-v4-polygon), [Sheriff (Robinhood)](#sheriff-robinhood), [BrownFi (Hemi)](#brownfi-hemi), [Morpheus (Robinhood)](#morpheus-robinhood), [KittenSwap (Robinhood)](#kittenswap-robinhood), [Nami (Base)](#nami-base), [Nami (Ethereum)](#nami-ethereum), [Nami (Robinhood)](#nami-robinhood) |
-| `0xe4894f29e2491e531db85584561de8b8869774d41313c860cf4089d80a51d8a4` | Integral, Integral 1.0 | [Nest (Hyperliquid)](#nest-hyperliquid), [Alandale (Robinhood)](#alandale-robinhood) |
+| `0xe4894f29e2491e531db85584561de8b8869774d41313c860cf4089d80a51d8a4` | Integral 1.0 | [Nest (Hyperliquid)](#nest-hyperliquid), [Alandale (Robinhood)](#alandale-robinhood) |
 | `0x28ca930dce4183e0e1f76abe6e52699579ae7beaeab98fac2b94e33c213f7d4a` | Integral 1.2.2 | [SparkDex (Flare)](#sparkdex-flare) |
-
-## Plugin modules
-
-Features / plugin modules enabled by default in each deployment.
-
-| Module | Deployments | Used by |
-|--------|:-----------:|---------|
-| Dynamic Fee | 40 | _all_ |
-| TWAP Oracle | 40 | _all_ |
-| Farming | 37 | [QuickSwap V3 (Polygon)](#quickswap-v3-polygon), [ZyberSwap (Arbitrum)](#zyberswap-arbitrum), [Thena (BSC)](#thena-bsc), [Camelot (Arbitrum)](#camelot-arbitrum), [Lynex (Linea)](#lynex-linea), [Swapr (Gnosis)](#swapr-gnosis), [Swapsicle (Telos)](#swapsicle-telos), [Swapsicle (Mantle)](#swapsicle-mantle), [Hercules (Metis)](#hercules-metis), [QuickSwap (xLayer)](#quickswap-xlayer), [Molten (Core DAO)](#molten-core-dao), [Swapsicle (Taiko)](#swapsicle-taiko), [Thena Integral (BSC)](#thena-integral-bsc), [Swapx (Sonic)](#swapx-sonic), [W-DEX (Polygon)](#w-dex-polygon), [Henjin (Base)](#henjin-base), [QuickSwap V4 (Soneium)](#quickswap-v4-soneium), [Treble (Base)](#treble-base), [Thirdfy (Base)](#thirdfy-base), [QuickSwap V4 (Base)](#quickswap-v4-base), [Hydrex (Base)](#hydrex-base), [Blackhole (Avalanche)](#blackhole-avalanche), [KittenSwap (Hyperliquid)](#kittenswap-hyperliquid), [Rooster (Plume)](#rooster-plume), [Nest (Hyperliquid)](#nest-hyperliquid), [Atlantis (Monad)](#atlantis-monad), [Satsuma (Citrea)](#satsuma-citrea), [SparkDex (Flare)](#sparkdex-flare), [Supernova (Ethereum)](#supernova-ethereum), [QuickSwap V4 (Polygon)](#quickswap-v4-polygon), [BrownFi (Hemi)](#brownfi-hemi), [Alandale (Robinhood)](#alandale-robinhood), [Morpheus (Robinhood)](#morpheus-robinhood), [KittenSwap (Robinhood)](#kittenswap-robinhood), [Nami (Base)](#nami-base), [Nami (Ethereum)](#nami-ethereum), [Nami (Robinhood)](#nami-robinhood) |
-| Safety Switch | 23 | [QuickSwap V3 (Polygon)](#quickswap-v3-polygon), [ZyberSwap (Arbitrum)](#zyberswap-arbitrum), [Thena (BSC)](#thena-bsc), [Camelot (Arbitrum)](#camelot-arbitrum), [Lynex (Linea)](#lynex-linea), [Swapr (Gnosis)](#swapr-gnosis), [Hercules (Metis)](#hercules-metis), [QuickSwap (xLayer)](#quickswap-xlayer), [QuickSwap V4 (Soneium)](#quickswap-v4-soneium), [QuickSwap V4 (Base)](#quickswap-v4-base), [Hydrex (Base)](#hydrex-base), [Blackhole (Avalanche)](#blackhole-avalanche), [Camelot AMMv4 (Arbitrum)](#camelot-ammv4-arbitrum), [Cypher (Ethereum)](#cypher-ethereum), [Atlantis (Monad)](#atlantis-monad), [Satsuma (Citrea)](#satsuma-citrea), [SparkDex (Flare)](#sparkdex-flare), [Supernova (Ethereum)](#supernova-ethereum), [QuickSwap V4 (Polygon)](#quickswap-v4-polygon), [Sheriff (Robinhood)](#sheriff-robinhood), [BrownFi (Hemi)](#brownfi-hemi), [Morpheus (Robinhood)](#morpheus-robinhood), [KittenSwap (Robinhood)](#kittenswap-robinhood) |
-| MEVX | 6 | [QuickSwap V4 (Soneium)](#quickswap-v4-soneium), [QuickSwap V4 (Base)](#quickswap-v4-base), [QuickSwap V4 (Polygon)](#quickswap-v4-polygon), [Nami (Base)](#nami-base), [Nami (Ethereum)](#nami-ethereum), [Nami (Robinhood)](#nami-robinhood) |
-| Fee Discount | 5 | [Thena Integral (BSC)](#thena-integral-bsc), [Blackhole (Avalanche)](#blackhole-avalanche), [Satsuma (Citrea)](#satsuma-citrea), [Supernova (Ethereum)](#supernova-ethereum), [Morpheus (Robinhood)](#morpheus-robinhood) |
-| Limit Order | 4 | [Rooster (Plume)](#rooster-plume), [Atlantis (Monad)](#atlantis-monad), [BrownFi (Hemi)](#brownfi-hemi), [Morpheus (Robinhood)](#morpheus-robinhood) |
-| Sliding Fee | 4 | [Hydrex (Base)](#hydrex-base), [Camelot AMMv4 (Arbitrum)](#camelot-ammv4-arbitrum), [Cypher (Ethereum)](#cypher-ethereum), [Sheriff (Robinhood)](#sheriff-robinhood) |
-| Fee Override | 3 | [Nami (Base)](#nami-base), [Nami (Ethereum)](#nami-ethereum), [Nami (Robinhood)](#nami-robinhood) |
-| Reflex | 3 | [Blackhole (Avalanche)](#blackhole-avalanche), [Satsuma (Citrea)](#satsuma-citrea), [Supernova (Ethereum)](#supernova-ethereum) |
 
 ## Deployment details
 
@@ -140,7 +122,7 @@ Grouped by network.
 
 #### ZyberSwap · Arbitrum
 
-Algebra **1.0** · deployed 2023-02-20 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch
+Algebra **1.0** · deployed 2023-02-20
 
 | Contract | Address |
 |----------|---------|
@@ -156,7 +138,7 @@ Algebra **1.0** · deployed 2023-02-20 · plugins: Dynamic Fee, TWAP Oracle, Far
 
 #### Camelot · Arbitrum
 
-Algebra **1.9** · deployed 2023-06-14 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch
+Algebra **1.9** · deployed 2023-06-14
 
 | Contract | Address |
 |----------|---------|
@@ -172,15 +154,15 @@ Algebra **1.9** · deployed 2023-06-14 · plugins: Dynamic Fee, TWAP Oracle, Far
 
 #### Camelot AMMv4 · Arbitrum
 
-Algebra **Integral 1.2.1** · deployed 2025-10-21 · plugins: Dynamic Fee, TWAP Oracle, Safety Switch, Sliding Fee
+Algebra **Integral 1.2.1** · deployed 2025-10-21
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0xBefC4b405041c5833f53412fF997ed2f697a2f37` |
-| Pool Deployer | `0x799d2b523b515f466cc0f53512c64e91b75d23ba` |
+| Pool Deployer | `0x799d2b523B515F466cc0F53512C64e91b75d23ba` |
 | Swap Router | `0x4ee15342d6Deb297c3A2aA7CFFd451f788675F53` |
 | Quoter | `0xFe24b2cDfF01B644995bc248bA8497467d688F7B` |
-| QuoterV2 | `0x84060ea04ce8a37f3675c53003db8cbf91da0bdf` |
+| QuoterV2 | `0x84060ea04Ce8A37F3675C53003DB8CBf91dA0bDf` |
 | Init code hash | `0xa18736c3ee97fe3c96c9428c0cc2a9116facec18e84f95f9da30543f8238a782` |
 | Subgraph | The Graph: `https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/CpFwPhB7ZBdv4MAEMqhstY36sDnTyXPbMsbMnjViBHNZ` |
 
@@ -192,27 +174,27 @@ Algebra **Integral 1.2.1** · deployed 2025-10-21 · plugins: Dynamic Fee, TWAP 
 
 #### Blackhole · Avalanche
 
-Algebra **Integral** · deployed 2025-07-04 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch, Fee Discount, Reflex
+Algebra **Integral 1.2.2** · deployed 2025-07-04
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0x512eb749541B7cf294be882D636218c84a5e9E5F` |
 | Pool Deployer | `0x9B2441037E286d5Bf9456a3BE7b5273fe28DbA1e` |
-| Swap Router | `0xabfc48e8bed7b26762745f3139555f320119709d` |
-| Quoter | `0x7a88c46740fdfe446dd6ad97cc0a94716848d214` |
-| QuoterV2 | `0x3e182bcf14be6142b9217847ec1112e3c39eb689` |
+| Swap Router | `0xaBfc48e8BED7b26762745f3139555F320119709d` |
+| Quoter | `0x7A88C46740fDFE446DD6Ad97cc0A94716848D214` |
+| QuoterV2 | `0x3e182bcf14Be6142b9217847ec1112e3c39Eb689` |
 | Init code hash | `0xeaa3eea3233916c82fe1281a51bd9cde844b7c4673c0714ca0028a57f5634752` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_cm8gyxv0x02qv01uphvy69ey6/subgraphs/poap-subgraph-core/avax-main/gn` |
 
 <details>
 <summary>Custom pool deployers (6)</summary>
 
-- `0x0aff494476dc74cf7bb5dd005c2b1fe7be76efa2`
-- `0x43c4b7bd4c173992c6711c631859a2eac84bf8db`
-- `0x58b05074d52d1a84d8ffdadda3c1b652e8c56994`
-- `0x5d433a94a4a2aa8f9aa34d8d15692dc2e9960584`
-- `0xdcfccf2e8c4efbba9127b80eac76c5a122125d29`
-- `0xf9221de143a0e57c324bf2a0f281e605e845d767`
+- `0x0AFf494476Dc74CF7BB5Dd005c2B1fE7Be76efA2`
+- `0x43c4b7BD4C173992C6711c631859A2EAC84BF8Db`
+- `0x58b05074D52D1a84D8FfDAddA3c1b652e8C56994`
+- `0x5D433A94A4a2aA8f9AA34D8D15692Dc2E9960584`
+- `0xDcFccf2e8c4EfBba9127B80eAc76c5A122125d29`
+- `0xf9221dE143A0E57c324bF2a0f281e605e845D767`
 
 </details>
 
@@ -224,7 +206,7 @@ Algebra **Integral** · deployed 2025-07-04 · plugins: Dynamic Fee, TWAP Oracle
 
 #### Thena · BSC
 
-Algebra **1.0** · deployed 2023-02-27 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch
+Algebra **1.0** · deployed 2023-02-27
 
 | Contract | Address |
 |----------|---------|
@@ -240,15 +222,15 @@ Algebra **1.0** · deployed 2023-02-27 · plugins: Dynamic Fee, TWAP Oracle, Far
 
 #### Thena Integral · BSC
 
-Algebra **Integral 1.2** · deployed 2024-11-18 · plugins: Dynamic Fee, TWAP Oracle, Farming, Fee Discount
+Algebra **Integral 1.2** · deployed 2024-11-18
 
 | Contract | Address |
 |----------|---------|
-| Factory | `0x30055f87716d3dfd0e5198c27024481099fb4a98` |
-| Pool Deployer | `0x06852dc9d6e44782dd02994c368febc4dc1b8a17` |
-| Swap Router | `0xb85fdbb78a735584592df49ed7cd061b01a2e6b7` |
-| Quoter | `0x6cf8dd678619bdd84f5ea7d487d75970920ee83e` |
-| QuoterV2 | `0x71af3b059b1daa81ee65529bca82779edfc3916d` |
+| Factory | `0x30055F87716d3DFD0E5198C27024481099fB4A98` |
+| Pool Deployer | `0x06852dC9D6E44782Dd02994C368feBc4dC1b8a17` |
+| Swap Router | `0xb85Fdbb78a735584592Df49ED7cD061b01A2e6B7` |
+| Quoter | `0x6cF8dD678619bDd84f5ea7d487d75970920eE83E` |
+| QuoterV2 | `0x71af3B059B1dAa81eE65529bca82779EDfC3916d` |
 | Init code hash | `0xb3fc09be5eb433d99b1ec89fd8435aaf5ffea75c1879e19028aa2414a14b3c85` |
 | Subgraph | The Graph: `https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/BoHp9H2rGzVFPiqc56PJ1Gw7EPDaiHMcupsUuksMGp2K` |
 
@@ -260,15 +242,15 @@ Algebra **Integral 1.2** · deployed 2024-11-18 · plugins: Dynamic Fee, TWAP Or
 
 #### Henjin · Base
 
-Algebra **Integral 1.1** · deployed 2025-01-09 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.1** · deployed 2025-01-09
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0x4963818c35d5793D771bf8091c750b5A71eD101b` |
-| Pool Deployer | `0x7ba8f4042f2f7c5c160d92db2a264c3f69a1c959` |
-| Swap Router | `0x06adcb683db506db7fb6dd201d393f91ef36b20b` |
-| Quoter | `0x5e87c9562d47f1d8ce7add4c42fc1ec69521e367` |
-| QuoterV2 | `0x6cb3de9aa2d0c12155f7d95ce08a0b9657e2da70` |
+| Pool Deployer | `0x7bA8f4042F2f7C5C160d92Db2a264c3f69a1C959` |
+| Swap Router | `0x06aDCB683DB506Db7FB6dD201D393f91EF36B20b` |
+| Quoter | `0x5E87c9562D47F1d8ce7AdD4c42Fc1eC69521E367` |
+| QuoterV2 | `0x6cb3DE9AA2d0c12155F7D95cE08a0b9657E2da70` |
 | Init code hash | `0x4b9e4a8044ce5695e06fce9421a63b6f5c3db8a561eebb30ea4c775469e36eaf` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_clvwe2yydw1n701uh6yple20i/subgraphs/henjinai-base-info/1.0.3/gn` |
 
@@ -276,15 +258,15 @@ Algebra **Integral 1.1** · deployed 2025-01-09 · plugins: Dynamic Fee, TWAP Or
 
 #### Treble · Base
 
-Algebra **Integral 1.2** · deployed 2025-01-16 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.2** · deployed 2025-01-16
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0xAC900f12fB25d514e3ccFE8572B153A9991cA4e7` |
-| Pool Deployer | `0x19652b0d7ccddd35e9cc4acf418556c3dd0fd31f` |
-| Swap Router | `0x347539d82a14c0a3a89769f1024774a545a151ac` |
-| Quoter | `0x22fa931a5c68dd802ee31e95e90e13f26bae3263` |
-| QuoterV2 | `0x1eef51c6bc1bdf6dcf20193c76c3b9254dc409fe` |
+| Pool Deployer | `0x19652b0d7ccddD35E9CC4aCF418556C3Dd0fd31f` |
+| Swap Router | `0x347539D82A14C0A3a89769f1024774A545a151ac` |
+| Quoter | `0x22FA931A5C68dD802EE31e95E90e13F26baE3263` |
+| QuoterV2 | `0x1eeF51c6bc1bDf6dCF20193C76C3B9254Dc409Fe` |
 | Init code hash | `0xb3fc09be5eb433d99b1ec89fd8435aaf5ffea75c1879e19028aa2414a14b3c85` |
 | Subgraph | The Graph: `https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/8rV9EcKW8J8u6rt7t9vdCf2gCieiaEM1TiKWYxVTxa4i` |
 
@@ -292,15 +274,15 @@ Algebra **Integral 1.2** · deployed 2025-01-16 · plugins: Dynamic Fee, TWAP Or
 
 #### Thirdfy · Base
 
-Algebra **Integral 1.2** · deployed 2025-03-07 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.2** · deployed 2025-03-07
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0xEFCB993e113ea8197C17c6f4959495929Be0B68e` |
-| Pool Deployer | `0x1a10a28a0ee400b64057e3edfa778bb4b71d5e32` |
-| Swap Router | `0xf84a0bdd18e3b24e0dcbf516adcc960d09a3a5a0` |
-| Quoter | `0x584741504159b0f8b2fd38932808d34a9e0604d1` |
-| QuoterV2 | `0x560c6c7d89e40c8900ab41cd6db03cad2f614902` |
+| Pool Deployer | `0x1a10A28A0Ee400B64057e3edFA778BB4b71D5e32` |
+| Swap Router | `0xf84a0BdD18E3b24e0DCbf516ADcC960d09a3a5A0` |
+| Quoter | `0x584741504159b0F8B2fD38932808d34a9E0604D1` |
+| QuoterV2 | `0x560C6c7d89e40c8900AB41cd6dB03CAd2f614902` |
 | Init code hash | `0xb3fc09be5eb433d99b1ec89fd8435aaf5ffea75c1879e19028aa2414a14b3c85` |
 | Subgraph | The Graph: `https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/HoaAeRNtfrL7h7CMKs7UQprDhQdo7DHsAe6TaeQD6Wh8` |
 
@@ -308,7 +290,7 @@ Algebra **Integral 1.2** · deployed 2025-03-07 · plugins: Dynamic Fee, TWAP Or
 
 #### QuickSwap V4 · Base
 
-Algebra **Integral 1.2.1** · deployed 2025-05-26 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch, MEVX
+Algebra **Integral 1.2.1** · deployed 2025-05-26
 
 | Contract | Address |
 |----------|---------|
@@ -324,14 +306,14 @@ Algebra **Integral 1.2.1** · deployed 2025-05-26 · plugins: Dynamic Fee, TWAP 
 
 #### Hydrex · Base
 
-Algebra **Integral 1.2.1** · deployed 2025-06-16 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch, Sliding Fee
+Algebra **Integral 1.2.1** · deployed 2025-06-16
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0x36077D39cdC65E1e3FB65810430E5b2c4D5fA29E` |
 | Pool Deployer | `0x1595A5D101d69D2a2bAB2976839cC8eeEb13Ab94` |
 | Swap Router | `0x6f4bE24d7dC93b6ffcBAb3Fd0747c5817Cea3F9e` |
-| Quoter | `0x85dd131eec48416a3affb098140d2bf94c1934ee` |
+| Quoter | `0x85dD131EeC48416A3aFFB098140d2bf94c1934ee` |
 | QuoterV2 | `0x08b46265643a5389529D6f6616FA4a0d66F13Fdb` |
 | Init code hash | `0xa18736c3ee97fe3c96c9428c0cc2a9116facec18e84f95f9da30543f8238a782` |
 | Subgraph | Self-hosted: `https://analytics-subgraph.hydrex.fi/` |
@@ -340,7 +322,7 @@ Algebra **Integral 1.2.1** · deployed 2025-06-16 · plugins: Dynamic Fee, TWAP 
 
 #### Nami · Base
 
-Algebra **Integral 1.2.2** · deployed 2026-09-13 · plugins: Dynamic Fee, TWAP Oracle, Farming, MEVX, Fee Override
+Algebra **Integral 1.2.2** · deployed 2026-09-13
 
 | Contract | Address |
 |----------|---------|
@@ -360,15 +342,15 @@ Algebra **Integral 1.2.2** · deployed 2026-09-13 · plugins: Dynamic Fee, TWAP 
 
 #### Satsuma · Citrea
 
-Algebra **Integral 1.2.2** · deployed 2026-01-16 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch, Reflex, Fee Discount
+Algebra **Integral 1.2.2** · deployed 2026-01-16
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0x10253594A832f967994b44f33411940533302ACb` |
-| Pool Deployer | `0xd7cb0e0692f2d55a17ba81c1fe5501d66774fc4a` |
-| Swap Router | `0x3012e9049d05b4b5369d690114d5a5861ebb85cb` |
-| Quoter | `0x03f8b4b140249dc7b2503c928e7258cce1d91f1a` |
-| QuoterV2 | `0xa77ad9f635a3fb3bccc5e6d1a87cb269746aba17` |
+| Pool Deployer | `0xd7cB0E0692f2D55A17bA81c1fE5501D66774fC4A` |
+| Swap Router | `0x3012E9049d05B4B5369D690114D5A5861EbB85cb` |
+| Quoter | `0x03f8B4b140249Dc7B2503C928E7258CCe1d91F1A` |
+| QuoterV2 | `0xa77aD9f635a3FB3bCCC5E6d1A87cB269746Aba17` |
 | Init code hash | `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` |
 | Subgraph | — |
 
@@ -380,15 +362,15 @@ Algebra **Integral 1.2.2** · deployed 2026-01-16 · plugins: Dynamic Fee, TWAP 
 
 #### Molten · Core DAO
 
-Algebra **Integral 1.0** · deployed 2024-07-10 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.0** · deployed 2024-07-10
 
 | Contract | Address |
 |----------|---------|
-| Factory | `0x74efe55bea4988e7d92d03efd8ddb8bf8b7bd597` |
-| Pool Deployer | `0x24196b3f35e1b8313016b9f6641d605dcf48a76a` |
-| Swap Router | `0x832933ba44658c50ae6152039cd30a6f4c2432b1` |
-| Quoter | `0x6dc367969b2d856070dbc56f086890df1bb70885` |
-| QuoterV2 | `0x20da24b5fac067930ced329a3457298172510fe7` |
+| Factory | `0x74EfE55beA4988e7D92D03EFd8ddB8BF8b7bD597` |
+| Pool Deployer | `0x24196b3f35E1B8313016b9f6641D605dCf48A76a` |
+| Swap Router | `0x832933BA44658C50ae6152039Cd30A6f4C2432b1` |
+| Quoter | `0x6DC367969b2D856070dBC56f086890DF1bB70885` |
+| QuoterV2 | `0x20dA24b5FaC067930Ced329A3457298172510Fe7` |
 | Init code hash | `0xf96d2474815c32e070cd63233f06af5413efc5dcb430aee4ff18cc29007c562d` |
 | Subgraph | Self-hosted: `https://thegraph.coredao.org/subgraphs/name/glyph/analytics` |
 
@@ -400,45 +382,45 @@ Algebra **Integral 1.0** · deployed 2024-07-10 · plugins: Dynamic Fee, TWAP Or
 
 #### Cypher · Ethereum
 
-Algebra **Integral 1.2.1** · deployed 2025-11-06 · plugins: Dynamic Fee, TWAP Oracle, Safety Switch, Sliding Fee
+Algebra **Integral 1.2.1** · deployed 2025-11-06
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0xfb8Ed3485EfA29a0e4bed93351dD51B59fC4b0f0` |
-| Pool Deployer | `0x42ac1bef3f25c29bbe5e06ef5df3d00ead7cf20f` |
-| Swap Router | `0x20c5893f69f635f55b0367c519f3f95e59c0b0ab` |
-| Quoter | `0x02f22d58d161d1c291abfe88764d84120f20f723` |
-| QuoterV2 | `0xeae871c4a8dd267146558c362c86805fb7e3fd2f` |
+| Pool Deployer | `0x42ac1bEf3f25C29bbE5e06eF5DF3D00eAd7cf20F` |
+| Swap Router | `0x20C5893f69F635f55b0367C519F3f95e59c0b0Ab` |
+| Quoter | `0x02f22D58d161d1C291ABfe88764d84120f20F723` |
+| QuoterV2 | `0xeae871C4a8dD267146558C362c86805FB7e3Fd2F` |
 | Init code hash | `0xa18736c3ee97fe3c96c9428c0cc2a9116facec18e84f95f9da30543f8238a782` |
 | Subgraph | The Graph: `https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/8knsFRJjoEtsRECVSdxhfbvidipCMdBjXx1hQmMRujHx` |
 
 <details>
 <summary>Custom pool deployers (24)</summary>
 
-- `0x0e67f4c6e148e79b84a16579009c3bc0d8579a34`
-- `0x1b63929f0a4f0d01c2d9375b0090a3af6c4e6ec9`
-- `0x2080ce743b1b731e8228fecd0b0c15c24e8ca631`
-- `0x214fcdd0b59374172d3e5d9a10d6fd8c44f67146`
-- `0x2d9845b2eb3a3142417ca305c5ce57327dbcb814`
-- `0x4203098c4cf3551d1bb38ee9ae2f4a48313c4203`
-- `0x42e84c7a052bcb6422e629982f1eb335407dd978`
-- `0x478dc624b9cfb68ed1cea0e7b51a6279905f7fb3`
-- `0x66223882a6cf308f6e63266a7a05454db0d81bfe`
-- `0x6fb590394e9a1a899836e82e0f14698a0fdebe80`
-- `0x70da58cf581193639255e0952a9c2a40e827846e`
-- `0x7bab834c3d2a10df06d51839e3e19da046b52629`
-- `0x867d28d847be9b2cc69f65fc0f764e53202992ac`
-- `0xa37fb863c78bba299661f4f00ec53f767d7bd92c`
-- `0xb0755a85503a254be46eb40fe5b1e4bb315c6a69`
-- `0xb9783d9bd7022b1fca458518dc0e10646720acf0`
-- `0xbb7792aeca7a9195c45a571f2044e917770f99b5`
-- `0xc1f5a7f825fdc8a3cc5b19cc0ea62ab448cc0c18`
-- `0xc54e39f6602f825b87cbd34c4f044ad5c4249827`
-- `0xccd3cf24279bbd0b12ab2bf3f6f73fdee1f08270`
-- `0xe6a1f298c72be7fc3cae7bc28ff633ad1428c634`
-- `0xebc742b6e9c63ad908675d4d25982bcebaa036b9`
-- `0xf0f851430cb23de0eeee0bafe02a85c8014d07cf`
-- `0xfd5c15037c90cbd5286a5fc8e44f50ba444ddfd0`
+- `0x0E67F4c6E148E79B84a16579009c3BC0d8579a34`
+- `0x1b63929f0A4f0d01C2d9375B0090A3Af6c4e6eC9`
+- `0x2080CE743b1b731E8228FEcd0B0C15c24e8ca631`
+- `0x214Fcdd0b59374172D3e5D9A10D6fd8c44f67146`
+- `0x2D9845B2Eb3A3142417CA305c5ce57327dbcB814`
+- `0x4203098c4cf3551D1bB38eE9aE2f4a48313c4203`
+- `0x42e84C7A052bCB6422e629982f1eb335407dD978`
+- `0x478Dc624b9CFB68eD1Cea0E7B51A6279905F7FB3`
+- `0x66223882A6Cf308f6e63266a7a05454db0D81Bfe`
+- `0x6fB590394e9a1A899836E82e0f14698a0FDebe80`
+- `0x70dA58Cf581193639255e0952a9c2A40e827846e`
+- `0x7BAb834C3d2A10dF06D51839e3e19Da046B52629`
+- `0x867d28D847be9b2Cc69F65FC0f764E53202992Ac`
+- `0xA37fB863c78bbA299661f4f00ec53F767d7bD92C`
+- `0xB0755A85503a254BE46eB40Fe5B1E4Bb315c6A69`
+- `0xB9783D9Bd7022b1fCa458518dC0e10646720AcF0`
+- `0xbb7792aEcA7A9195C45A571F2044E917770F99B5`
+- `0xc1F5a7F825fdc8a3cc5B19cC0ea62Ab448Cc0C18`
+- `0xc54e39f6602f825B87cBD34C4F044aD5c4249827`
+- `0xccD3CF24279bbD0b12ab2bf3f6f73fdee1f08270`
+- `0xe6A1F298C72Be7Fc3cAe7BC28ff633Ad1428c634`
+- `0xebc742b6e9C63AD908675d4D25982BcebaA036B9`
+- `0xf0f851430cB23De0Eeee0BafE02a85c8014d07Cf`
+- `0xfD5C15037c90Cbd5286A5FC8e44f50BA444DDFd0`
 
 </details>
 
@@ -446,26 +428,26 @@ Algebra **Integral 1.2.1** · deployed 2025-11-06 · plugins: Dynamic Fee, TWAP 
 
 #### Supernova · Ethereum
 
-Algebra **Integral** · deployed 2026-02-05 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch, Fee Discount, Reflex
+Algebra **Integral 1.2.2** · deployed 2026-02-05
 
 | Contract | Address |
 |----------|---------|
-| Factory | `0x44b7fbd4d87149efa5347c451e74b9fd18e89c55` |
-| Pool Deployer | `0x45bc0f9855a626743d57d37d989f3b9462deba45` |
-| Swap Router | `0x72d63a5b080e1b89cc93f9b9f50cbfa5e291c8ac` |
-| Quoter | `0xf9439cd803dcb11fa574bcc8421207f89b529e41` |
-| QuoterV2 | `0x8217550d36823b1194b58562dac55d7fe8efb727` |
+| Factory | `0x44B7fBd4D87149eFa5347c451E74B9FD18E89c55` |
+| Pool Deployer | `0x45bC0f9855A626743d57D37D989F3B9462dEbA45` |
+| Swap Router | `0x72D63A5B080e1B89cC93F9B9F50cbfA5e291c8ac` |
+| Quoter | `0xF9439CD803dcB11FA574bCC8421207f89B529E41` |
+| QuoterV2 | `0x8217550d36823b1194b58562dAc55d7FE8EFB727` |
 | Init code hash | `0xeaa3eea3233916c82fe1281a51bd9cde844b7c4673c0714ca0028a57f5634752` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_cm8gyxv0x02qv01uphvy69ey6/subgraphs/core/algebrasnmainnet/gn` |
 
 <details>
 <summary>Custom pool deployers (5)</summary>
 
-- `0xc815b4e0abae3155f8f4f9e404f17c9fa6928eb8`
-- `0x1c798614ef4c6a8f8a1aab25785714933e59e963`
-- `0x44acd9579650d300ebbeac2e483b97fdcacdddc0`
-- `0xd7b7cc843331cbdc857d5e7615d320b8b4ac090e`
-- `0x42f5ecd6497d42e093de05bec73e33ceb82493da`
+- `0xC815B4E0aBAe3155F8f4F9E404f17c9Fa6928eB8`
+- `0x1C798614ef4C6A8F8a1aaB25785714933E59E963`
+- `0x44Acd9579650D300EbBEAc2E483b97FdCACdDDC0`
+- `0xD7B7CC843331Cbdc857d5E7615d320B8B4AC090e`
+- `0x42F5Ecd6497d42E093dE05BEC73E33CeB82493Da`
 
 </details>
 
@@ -473,7 +455,7 @@ Algebra **Integral** · deployed 2026-02-05 · plugins: Dynamic Fee, TWAP Oracle
 
 #### Nami · Ethereum
 
-Algebra **Integral 1.2.2** · deployed 2026-09-13 · plugins: Dynamic Fee, TWAP Oracle, Farming, MEVX, Fee Override
+Algebra **Integral 1.2.2** · deployed 2026-09-13
 
 | Contract | Address |
 |----------|---------|
@@ -493,7 +475,7 @@ Algebra **Integral 1.2.2** · deployed 2026-09-13 · plugins: Dynamic Fee, TWAP 
 
 #### SparkDex · Flare
 
-Algebra **Integral 1.2.2** · deployed 2026-01-26 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch
+Algebra **Integral 1.2.2** · deployed 2026-01-26
 
 | Contract | Address |
 |----------|---------|
@@ -508,11 +490,11 @@ Algebra **Integral 1.2.2** · deployed 2026-01-26 · plugins: Dynamic Fee, TWAP 
 <details>
 <summary>Custom pool deployers (5)</summary>
 
-- `0x76cf62b93c870b80d2d3491d61a36a34339f3ff4`
-- `0x89c5ca927aa9f91f4cf672c0e2d2cc69be4b8a77`
-- `0x9aebdeed7b0f7ee75cc7de4010ffb2bfa2689bee`
-- `0xbe2e4c43c3b811b1df78b138e9a73755423f1a96`
-- `0xdcb7f7eb02b12c8017e5175e10af3917c5d6efcd`
+- `0x76Cf62B93C870b80d2d3491d61A36A34339F3ff4`
+- `0x89C5CA927aA9f91f4CF672C0e2D2cc69bE4B8A77`
+- `0x9AebDeed7b0F7EE75CC7de4010ffb2BFa2689BEE`
+- `0xbe2e4c43C3B811B1Df78b138e9a73755423f1A96`
+- `0xDCB7F7eb02b12c8017e5175e10aF3917c5D6EFCD`
 
 </details>
 
@@ -524,14 +506,14 @@ Algebra **Integral 1.2.2** · deployed 2026-01-26 · plugins: Dynamic Fee, TWAP 
 
 #### Swapr · Gnosis
 
-Algebra **1.9** · deployed 2023-09-22 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch
+Algebra **1.9** · deployed 2023-09-22
 
 | Contract | Address |
 |----------|---------|
-| Factory | `0xa0864cca6e114013ab0e27cbd5b6f4c8947da766` |
-| Pool Deployer | `0xc1b576ac6ec749d5ace1787bf9ec6340908ddb47` |
-| Swap Router | `0xffb643e73f280b97809a8b41f7232ab401a04ee1` |
-| Quoter | `0xcbad9fdf0d2814659eb26f600efdeaf005eda0f7` |
+| Factory | `0xA0864cCA6E114013AB0e27cbd5B6f4c8947da766` |
+| Pool Deployer | `0xC1b576AC6Ec749d5Ace1787bF9Ec6340908ddB47` |
+| Swap Router | `0xfFB643E73f280B97809A8b41f7232AB401a04ee1` |
+| Quoter | `0xcBaD9FDf0D2814659Eb26f600EFDeAF005Eda0F7` |
 | QuoterV2 | — |
 | Init code hash | `0xbce37a54eab2fcd71913a0d40723e04238970e7fc1159bfd58ad5b79531697e7` |
 | Subgraph | The Graph: `https://gateway-arbitrum.network.thegraph.com/api/<API_KEY>/subgraphs/id/AAA1vYjxwFHzbt6qKwLHNcDSASyr1J1xVViDH8gTMFMR` |
@@ -544,15 +526,15 @@ Algebra **1.9** · deployed 2023-09-22 · plugins: Dynamic Fee, TWAP Oracle, Far
 
 #### BrownFi · Hemi
 
-Algebra **Integral 1.2.2** · deployed 2026-07-22 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch, Limit Order
+Algebra **Integral 1.2.2** · deployed 2026-07-22
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0x10253594A832f967994b44f33411940533302ACb` |
-| Pool Deployer | `0xd7cb0e0692f2d55a17ba81c1fe5501d66774fc4a` |
-| Swap Router | `0x03f8b4b140249dc7b2503c928e7258cce1d91f1a` |
-| Quoter | `0x15fcbf9bc0797567053a8265b7e6f4ec43ea7327` |
-| QuoterV2 | `0x13fce0acbe6fb11641ab753212550574cad31415` |
+| Pool Deployer | `0xd7cB0E0692f2D55A17bA81c1fE5501D66774fC4A` |
+| Swap Router | `0x03f8B4b140249Dc7B2503C928E7258CCe1d91F1A` |
+| Quoter | `0x15fCbF9bC0797567053A8265b7E6f4eC43EA7327` |
+| QuoterV2 | `0x13fcE0acbe6Fb11641ab753212550574CaD31415` |
 | Init code hash | `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` |
 | Subgraph | The Graph: `https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/D1UwhrB45geUZTNQ2QwrXwGEhk69iBESApJJzz378ZeS` |
 
@@ -564,15 +546,15 @@ Algebra **Integral 1.2.2** · deployed 2026-07-22 · plugins: Dynamic Fee, TWAP 
 
 #### KittenSwap · Hyperliquid
 
-Algebra **Integral 1.2.2** · deployed 2025-08-13 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.2.2** · deployed 2025-08-13
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0x5f95E92c338e6453111Fc55ee66D4AafccE661A7` |
 | Pool Deployer | `0x88813b47D2687ceA50DBfd644EeFE17294E10303` |
-| Swap Router | `0x4e73e421480a7e0c24fb3c11019254ede194f736` |
-| Quoter | `0x3aa96edb755c44f3e50c5408a36abb52f28326ba` |
-| QuoterV2 | `0xc58874216afe47779aded27b8aad77e8bd6ebebb` |
+| Swap Router | `0x4e73E421480a7E0C24fB3c11019254edE194f736` |
+| Quoter | `0x3aA96eDb755C44F3E50C5408a36abb52f28326Ba` |
+| QuoterV2 | `0xc58874216AFe47779ADED27B8AAd77E8Bd6eBEBb` |
 | Init code hash | `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_cmcxkn8h7pwwc01x30a5e6t39/subgraphs/cl-analytics-prod/v1.0.2/gn` |
 
@@ -580,15 +562,15 @@ Algebra **Integral 1.2.2** · deployed 2025-08-13 · plugins: Dynamic Fee, TWAP 
 
 #### Nest · Hyperliquid
 
-Algebra **Integral** · deployed 2025-10-30 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.0** · deployed 2025-10-30
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0xF77Bd082c627aA54591cF2f2EaA811fd1AB3b1F3` |
-| Pool Deployer | `0x3842ce04380b8655a3a47ed87ea0d311adca161f` |
-| Swap Router | `0xaa26b8e5cadd04430c32787ecc3aa325e99681e9` |
-| Quoter | `0x89c3ab4f5342498e9edac5c43c07e9bd9ae4db78` |
-| QuoterV2 | `0xbea20609a4772311c5b81f814cd4f9ecaef5dfad` |
+| Pool Deployer | `0x3842CE04380B8655A3A47Ed87eA0D311ADCa161F` |
+| Swap Router | `0xaA26B8e5Cadd04430c32787eCC3AA325e99681e9` |
+| Quoter | `0x89C3aB4F5342498e9EdAC5C43C07e9Bd9AE4DB78` |
+| QuoterV2 | `0xBea20609A4772311c5b81F814Cd4f9ECaEF5DFAd` |
 | Init code hash | `0xe4894f29e2491e531db85584561de8b8869774d41313c860cf4089d80a51d8a4` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_cmfl7yikdo9zw01x014ly6v6b/subgraphs/hypenet-nest-algebra/1.0.0/gn` |
 
@@ -600,7 +582,7 @@ Algebra **Integral** · deployed 2025-10-30 · plugins: Dynamic Fee, TWAP Oracle
 
 #### Lynex · Linea
 
-Algebra **1.9** · deployed 2023-08-07 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch
+Algebra **1.9** · deployed 2023-08-07
 
 | Contract | Address |
 |----------|---------|
@@ -608,7 +590,7 @@ Algebra **1.9** · deployed 2023-08-07 · plugins: Dynamic Fee, TWAP Oracle, Far
 | Pool Deployer | `0x9A89490F1056A7BC607EC53F93b921fE666A2C48` |
 | Swap Router | `0x3921e8cb45B17fC029A0a6dE958330ca4e583390` |
 | Quoter | `0x851d97Fd7823E44193d227682e32234ef8CaC83e` |
-| QuoterV2 | `0xce829655b864e56fc34b783874cf9590053a0640` |
+| QuoterV2 | `0xcE829655b864E56fc34B783874cf9590053A0640` |
 | Init code hash | `0xc65e01e65f37c1ec2735556a24a9c10e4c33b2613ad486dd8209d465524bc3f4` |
 | Subgraph | The Graph: `https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/kp36LsTE4QKaMJUbBLg56gzLfYQF3GzJbcbwbM2qn49` |
 
@@ -620,7 +602,7 @@ Algebra **1.9** · deployed 2023-08-07 · plugins: Dynamic Fee, TWAP Oracle, Far
 
 #### Swapsicle · Mantle
 
-Algebra **Integral 1.0** · deployed 2023-09-25 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.0** · deployed 2023-09-25
 
 | Contract | Address |
 |----------|---------|
@@ -640,7 +622,7 @@ Algebra **Integral 1.0** · deployed 2023-09-25 · plugins: Dynamic Fee, TWAP Or
 
 #### Hercules · Metis
 
-Algebra **1.9** · deployed 2023-10-03 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch
+Algebra **1.9** · deployed 2023-10-03
 
 | Contract | Address |
 |----------|---------|
@@ -660,15 +642,15 @@ Algebra **1.9** · deployed 2023-10-03 · plugins: Dynamic Fee, TWAP Oracle, Far
 
 #### Atlantis · Monad
 
-Algebra **Integral 1.2.2** · deployed 2025-11-14 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch, Limit Order
+Algebra **Integral 1.2.2** · deployed 2025-11-14
 
 | Contract | Address |
 |----------|---------|
-| Factory | `0x10253594a832f967994b44f33411940533302acb` |
-| Pool Deployer | `0xd7cb0e0692f2d55a17ba81c1fe5501d66774fc4a` |
-| Swap Router | `0x3012e9049d05b4b5369d690114d5a5861ebb85cb` |
-| Quoter | `0x03f8b4b140249dc7b2503c928e7258cce1d91f1a` |
-| QuoterV2 | `0xa77ad9f635a3fb3bccc5e6d1a87cb269746aba17` |
+| Factory | `0x10253594A832f967994b44f33411940533302ACb` |
+| Pool Deployer | `0xd7cB0E0692f2D55A17bA81c1fE5501D66774fC4A` |
+| Swap Router | `0x3012E9049d05B4B5369D690114D5A5861EbB85cb` |
+| Quoter | `0x03f8B4b140249Dc7B2503C928E7258CCe1d91F1A` |
+| QuoterV2 | `0xa77aD9f635a3FB3bCCC5E6d1A87cB269746Aba17` |
 | Init code hash | `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_cm7el13de8iu101vb81pj6zv5/subgraphs/analytics/v1.0.0/gn` |
 
@@ -680,7 +662,7 @@ Algebra **Integral 1.2.2** · deployed 2025-11-14 · plugins: Dynamic Fee, TWAP 
 
 #### Rooster · Plume
 
-Algebra **Integral 1.2.2** · deployed 2025-08-16 · plugins: Dynamic Fee, TWAP Oracle, Farming, Limit Order
+Algebra **Integral 1.2.2** · deployed 2025-08-16
 
 | Contract | Address |
 |----------|---------|
@@ -695,7 +677,7 @@ Algebra **Integral 1.2.2** · deployed 2025-08-16 · plugins: Dynamic Fee, TWAP 
 <details>
 <summary>Custom pool deployers (1)</summary>
 
-- `0x21f5125d8e89591f5d77e120e13e9693c0a43cf2`
+- `0x21f5125D8E89591F5D77E120e13E9693C0a43Cf2`
 
 </details>
 
@@ -707,7 +689,7 @@ Algebra **Integral 1.2.2** · deployed 2025-08-16 · plugins: Dynamic Fee, TWAP 
 
 #### QuickSwap V3 · Polygon
 
-Algebra **1.0** · deployed 2022-09-02 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch
+Algebra **1.0** · deployed 2022-09-02
 
 | Contract | Address |
 |----------|---------|
@@ -723,15 +705,15 @@ Algebra **1.0** · deployed 2022-09-02 · plugins: Dynamic Fee, TWAP Oracle, Far
 
 #### W-DEX · Polygon
 
-Algebra **Integral 1.2** · deployed 2024-12-25 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.2** · deployed 2024-12-25
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0x215fDE4B415B9Ce21DEE6CAcEfc27Aa92441C4AA` |
-| Pool Deployer | `0x0b643d3a5903ed89921b85c889797dd9887125ad` |
-| Swap Router | `0x8dcac06a65bbe5b9b43368b6301598195a2c8c5a` |
-| Quoter | `0xf458330a8556b7578efd71db41551b874fb8c96d` |
-| QuoterV2 | `0x4947914a8ac07a21f647409157c6bafe7bdb5403` |
+| Pool Deployer | `0x0b643D3A5903ED89921b85c889797dd9887125Ad` |
+| Swap Router | `0x8dcAc06A65bBE5B9b43368B6301598195A2C8c5a` |
+| Quoter | `0xf458330A8556B7578efD71Db41551b874FB8C96D` |
+| QuoterV2 | `0x4947914a8Ac07a21f647409157c6Bafe7bdB5403` |
 | Init code hash | `0xb3fc09be5eb433d99b1ec89fd8435aaf5ffea75c1879e19028aa2414a14b3c85` |
 | Subgraph | The Graph: `https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/GRjn45pSybSFfpht8CgZdJ2XDGexcVcWEfMgKjwo7WwA` |
 
@@ -739,7 +721,7 @@ Algebra **Integral 1.2** · deployed 2024-12-25 · plugins: Dynamic Fee, TWAP Or
 
 #### QuickSwap V4 · Polygon
 
-Algebra **Integral 1.2.2** · deployed 2026-04-16 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch, MEVX
+Algebra **Integral 1.2.2** · deployed 2026-04-16
 
 | Contract | Address |
 |----------|---------|
@@ -759,15 +741,15 @@ Algebra **Integral 1.2.2** · deployed 2026-04-16 · plugins: Dynamic Fee, TWAP 
 
 #### Sheriff · Robinhood
 
-Algebra **Integral 1.2.2** · deployed 2026-07-03 · plugins: Dynamic Fee, TWAP Oracle, Safety Switch, Sliding Fee
+Algebra **Integral 1.2.2** · deployed 2026-07-03
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0x21Fd9aB06cc927E66013e89b045c26b3eDE7bB20` |
-| Pool Deployer | `0x9ac30d72168a4498ae5c80226f4d3c86278e8f80` |
-| Swap Router | `0xcb0615a1478838dea20e57447309be97f45dca0f` |
-| Quoter | `0xeea5857350f1f3dd441412f7be5651d0a6565c38` |
-| QuoterV2 | `0x5d41429545517317a46b1fa90012423469debba6` |
+| Pool Deployer | `0x9ac30D72168a4498aE5C80226F4d3C86278e8f80` |
+| Swap Router | `0xCb0615a1478838DeA20E57447309be97f45DcA0f` |
+| Quoter | `0xeEA5857350f1f3dD441412F7Be5651d0A6565C38` |
+| QuoterV2 | `0x5D41429545517317A46B1FA90012423469Debba6` |
 | Init code hash | `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_cmhfvhwp1000mqkp2g91h5ej1/subgraphs/sheriff-ammv4/prod/gn` |
 
@@ -775,15 +757,15 @@ Algebra **Integral 1.2.2** · deployed 2026-07-03 · plugins: Dynamic Fee, TWAP 
 
 #### Alandale · Robinhood
 
-Algebra **Integral 1.0** · deployed 2026-08-04 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.0** · deployed 2026-08-04
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0x16494A80E08Bcb9285D87b67149d7b01774D82F8` |
-| Pool Deployer | `0x2fadf533d9a098310007978730554f842547fc5f` |
-| Swap Router | `0x8971d5a8f950f021e97583855925b021bfae2b35` |
-| Quoter | `0x4d6685147d7b118eac7c2616897c21f13f4e60cc` |
-| QuoterV2 | `0x58b90ba087faa948128f84cfcfcbfb04639e0fe1` |
+| Pool Deployer | `0x2FAdF533d9A098310007978730554F842547FC5F` |
+| Swap Router | `0x8971d5A8F950F021e97583855925B021bfaE2b35` |
+| Quoter | `0x4d6685147D7b118Eac7C2616897c21f13F4e60Cc` |
+| QuoterV2 | `0x58b90bA087fAa948128F84cFCfCBfB04639e0FE1` |
 | Init code hash | `0xe4894f29e2491e531db85584561de8b8869774d41313c860cf4089d80a51d8a4` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_cms6oy9216bwr01wahoyxhk79/subgraphs/alandale-cl-mainnet/1.1.0/gn` |
 
@@ -791,15 +773,15 @@ Algebra **Integral 1.0** · deployed 2026-08-04 · plugins: Dynamic Fee, TWAP Or
 
 #### Morpheus · Robinhood
 
-Algebra **Integral 1.2.2** · deployed 2026-08-13 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch, Limit Order, Fee Discount
+Algebra **Integral 1.2.2** · deployed 2026-08-13
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0x10253594A832f967994b44f33411940533302ACb` |
-| Pool Deployer | `0xd7cb0e0692f2d55a17ba81c1fe5501d66774fc4a` |
-| Swap Router | `0x03f8b4b140249dc7b2503c928e7258cce1d91f1a` |
-| Quoter | `0x15fcbf9bc0797567053a8265b7e6f4ec43ea7327` |
-| QuoterV2 | `0x13fce0acbe6fb11641ab753212550574cad31415` |
+| Pool Deployer | `0xd7cB0E0692f2D55A17bA81c1fE5501D66774fC4A` |
+| Swap Router | `0x03f8B4b140249Dc7B2503C928E7258CCe1d91F1A` |
+| Quoter | `0x15fCbF9bC0797567053A8265b7E6f4eC43EA7327` |
+| QuoterV2 | `0x13fcE0acbe6Fb11641ab753212550574CaD31415` |
 | Init code hash | `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_cm8pwdzcow9bu01xm6gdhatu4/subgraphs/analytics/v1.0.0/gn` |
 
@@ -807,15 +789,15 @@ Algebra **Integral 1.2.2** · deployed 2026-08-13 · plugins: Dynamic Fee, TWAP 
 
 #### KittenSwap · Robinhood
 
-Algebra **Integral 1.2.2** · deployed 2026-09-04 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch
+Algebra **Integral 1.2.2** · deployed 2026-09-04
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0xf03875b5Ec5eAc83cab83A6c2ab17844304AA7a0` |
-| Pool Deployer | `0x45362763166cfed6174d312fa1449ea1fc37988a` |
-| Swap Router | `0x7064c7bb85979f008212877c4ce41285ddf5374c` |
-| Quoter | `0x1c4cbb62e18cf9c137c5d85096b5bc7819082691` |
-| QuoterV2 | `0xc45e0e18a82670a6dd1d19b5d6cc7a4314b3e07d` |
+| Pool Deployer | `0x45362763166CfED6174d312Fa1449EA1FC37988a` |
+| Swap Router | `0x7064C7Bb85979f008212877c4CE41285ddf5374C` |
+| Quoter | `0x1C4cbb62e18CF9C137c5D85096b5bC7819082691` |
+| QuoterV2 | `0xC45E0e18A82670A6Dd1D19b5D6CC7a4314B3E07d` |
 | Init code hash | `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_cmtligog3luwl01y36sh55iex/subgraphs/analytics/v1.0.0/gn` |
 
@@ -823,7 +805,7 @@ Algebra **Integral 1.2.2** · deployed 2026-09-04 · plugins: Dynamic Fee, TWAP 
 
 #### Nami · Robinhood
 
-Algebra **Integral 1.2.2** · deployed 2026-09-13 · plugins: Dynamic Fee, TWAP Oracle, Farming, MEVX, Fee Override
+Algebra **Integral 1.2.2** · deployed 2026-09-13
 
 | Contract | Address |
 |----------|---------|
@@ -843,7 +825,7 @@ Algebra **Integral 1.2.2** · deployed 2026-09-13 · plugins: Dynamic Fee, TWAP 
 
 #### QuickSwap V4 · Soneium
 
-Algebra **Integral 1.2** · deployed 2025-01-10 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch, MEVX
+Algebra **Integral 1.2** · deployed 2025-01-10
 
 | Contract | Address |
 |----------|---------|
@@ -863,7 +845,7 @@ Algebra **Integral 1.2** · deployed 2025-01-10 · plugins: Dynamic Fee, TWAP Or
 
 #### Swapx · Sonic
 
-Algebra **Integral 1.0** · deployed 2024-12-24 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.0** · deployed 2024-12-24
 
 | Contract | Address |
 |----------|---------|
@@ -883,15 +865,15 @@ Algebra **Integral 1.0** · deployed 2024-12-24 · plugins: Dynamic Fee, TWAP Or
 
 #### Swapsicle · Taiko
 
-Algebra **Integral 1.0** · deployed 2024-08-29 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.0** · deployed 2024-08-29
 
 | Contract | Address |
 |----------|---------|
-| Factory | `0xba90fc740a95a6997306255853959bb284cb748a` |
-| Pool Deployer | `0xb68b27a1c93a52d698eeca5a759e2e4469432c09` |
-| Swap Router | `0x6e497dbac6a91caef4de3c6432838d25fc377a9e` |
-| Quoter | `0x2939e1c0dc976b4ade181cafdfdc76f39f837f16` |
-| QuoterV2 | `0x19424cbe5079825984ba414a7ee34402d69f1ff5` |
+| Factory | `0xBa90FC740a95A6997306255853959Bb284cb748a` |
+| Pool Deployer | `0xb68b27a1c93A52d698EecA5a759E2E4469432C09` |
+| Swap Router | `0x6e497DbaC6a91CAeF4De3C6432838d25fC377a9e` |
+| Quoter | `0x2939E1c0DC976b4adE181CAFDfDC76F39f837F16` |
+| QuoterV2 | `0x19424CBE5079825984Ba414A7ee34402D69f1FF5` |
 | Init code hash | `0xf96d2474815c32e070cd63233f06af5413efc5dcb430aee4ff18cc29007c562d` |
 | Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_clr6mlufzbtuy01vd012wgt5k/subgraphs/swapsicle-analytics-taiko/prod/gn` |
 
@@ -903,7 +885,7 @@ Algebra **Integral 1.0** · deployed 2024-08-29 · plugins: Dynamic Fee, TWAP Or
 
 #### Swapsicle · Telos
 
-Algebra **Integral 1.0** · deployed 2023-09-25 · plugins: Dynamic Fee, TWAP Oracle, Farming
+Algebra **Integral 1.0** · deployed 2023-09-25
 
 | Contract | Address |
 |----------|---------|
@@ -923,15 +905,15 @@ Algebra **Integral 1.0** · deployed 2023-09-25 · plugins: Dynamic Fee, TWAP Or
 
 #### QuickSwap · xLayer
 
-Algebra **1.9** · deployed 2024-04-09 · plugins: Dynamic Fee, TWAP Oracle, Farming, Safety Switch
+Algebra **1.9** · deployed 2024-04-09
 
 | Contract | Address |
 |----------|---------|
 | Factory | `0xd2480162Aa7F02Ead7BF4C127465446150D58452` |
 | Pool Deployer | `0x56c2162254b0E4417288786eE402c2B41d4e181e` |
 | Swap Router | `0x4B9f4d2435Ef65559567e5DbFC1BbB37abC43B57` |
-| Quoter | `0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270` |
-| QuoterV2 | `0x4857dfd11c712e862ec362ceee29f7974b70efcd` |
+| Quoter | `0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270` |
+| QuoterV2 | `0x4857Dfd11c712e862eC362cEee29F7974B70EfcD` |
 | Init code hash | `0xbce37a54eab2fcd71913a0d40723e04238970e7fc1159bfd58ad5b79531697e7` |
 | Subgraph | The Graph Studio: `https://api.studio.thegraph.com/query/44554/qs-xlayer-v3/version/latest` |
 
@@ -956,7 +938,6 @@ Algebra **1.9** · deployed 2024-04-09 · plugins: Dynamic Fee, TWAP Oracle, Far
     "quoterV2": "0x…" | null,
     "customPoolDeployers": ["0x…"] | null
   },
-  "defaultPluginModules": ["Dynamic Fee", "TWAP Oracle", …],
   "subgraph": "https://…" | null      // <API_KEY> = your The Graph key
 }
 ```
@@ -991,9 +972,6 @@ import json
 dexes = json.load(open("algebra-dexes.json"))
 by_factory = {d["addresses"]["factory"].lower(): d for d in dexes}
 ```
-
-> [!TIP]
-> Address casing is mixed (some checksummed, some lowercase). Normalise with `.toLowerCase()` / `getAddress()` before comparing.
 
 ## Contributing
 

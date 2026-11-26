@@ -78,8 +78,8 @@ def render(dexes):
     w("# Algebra Integrations")
     w("")
     w(
-        "Registry of DEXes built on [Algebra](https://algebra.finance) — core contract "
-        "addresses, pool init code hashes, plugin modules and subgraph endpoints, "
+        "Registry of active DEXes built on [Algebra](https://algebra.finance) — core contract "
+        "addresses, pool init code hashes and subgraph endpoints, "
         "in one machine-readable file."
     )
     w("")
@@ -100,17 +100,16 @@ def render(dexes):
     # ---------- contents ----------
     w("## Contents")
     w("")
-    w("- [All deployments](#all-deployments)")
+    w("- [Deployments](#deployments)")
     w("- [Networks](#networks)")
     w("- [Init code hashes](#init-code-hashes)")
-    w("- [Plugin modules](#plugin-modules)")
     w("- [Deployment details](#deployment-details)")
     w("- [Using the data](#using-the-data)")
     w("- [Contributing](#contributing)")
     w("")
 
     # ---------- overview ----------
-    w("## All deployments")
+    w("## Deployments")
     w("")
     w(
         "Sorted by deployment date. Click a DEX for its full address list. "
@@ -161,22 +160,6 @@ def render(dexes):
         w(f"| `{h}` | {vers} | {users} |")
     w("")
 
-    # ---------- plugins ----------
-    w("## Plugin modules")
-    w("")
-    w("Features / plugin modules enabled by default in each deployment.")
-    w("")
-    modules = Counter(m for d in dexes for m in d["defaultPluginModules"])
-    w("| Module | Deployments | Used by |")
-    w("|--------|:-----------:|---------|")
-    for m, count in sorted(modules.items(), key=lambda kv: (-kv[1], kv[0])):
-        if count == len(dexes):
-            users = "_all_"
-        else:
-            users = ", ".join(ref(d) for d in dexes if m in d["defaultPluginModules"])
-        w(f"| {m} | {count} | {users} |")
-    w("")
-
     # ---------- details ----------
     w("## Deployment details")
     w("")
@@ -190,10 +173,7 @@ def render(dexes):
             w("")
             w(f"#### {d['name']} · {net}")
             w("")
-            w(
-                f"Algebra **{d['algebraVersion']}** · deployed {date(d['deployedAt'])} · "
-                f"plugins: {', '.join(d['defaultPluginModules'])}"
-            )
+            w(f"Algebra **{d['algebraVersion']}** · deployed {date(d['deployedAt'])}")
             w("")
             w("| Contract | Address |")
             w("|----------|---------|")
@@ -240,7 +220,6 @@ def render(dexes):
     w('    "quoterV2": "0x…" | null,')
     w('    "customPoolDeployers": ["0x…"] | null')
     w("  },")
-    w('  "defaultPluginModules": ["Dynamic Fee", "TWAP Oracle", …],')
     w('  "subgraph": "https://…" | null      // <API_KEY> = your The Graph key')
     w("}")
     w("```")
@@ -280,12 +259,6 @@ def render(dexes):
     w('dexes = json.load(open("algebra-dexes.json"))')
     w('by_factory = {d["addresses"]["factory"].lower(): d for d in dexes}')
     w("```")
-    w("")
-    w(
-        "> [!TIP]\n"
-        "> Address casing is mixed (some checksummed, some lowercase). "
-        "Normalise with `.toLowerCase()` / `getAddress()` before comparing."
-    )
     w("")
 
     # ---------- contributing ----------
