@@ -2,7 +2,7 @@
 
 Registry of active DEXes built on [Algebra](https://algebra.finance) — core contract addresses, pool init code hashes and subgraph endpoints, in one machine-readable file.
 
-**40** deployments · **29** protocols · **23** networks · **7** Algebra versions
+**40** deployments · **29** protocols · **23** networks · **8** Algebra versions
 
 > [!NOTE]
 > The source of truth is [`algebra-dexes.json`](./algebra-dexes.json). This README is generated from it by [`scripts/generate_readme.py`](./scripts/generate_readme.py) — edit the JSON, then regenerate.
@@ -57,11 +57,11 @@ Sorted by deployment date. Click a DEX for its full address list. 🔑 — subgr
 | 33 | [Sheriff](#sheriff-robinhood) | Robinhood | Integral 1.2.2 | 2026-07-03 | `0x21Fd9aB06cc927E66013e89b045c26b3eDE7bB20` | [Goldsky](https://api.goldsky.com/api/public/project_cmhfvhwp1000mqkp2g91h5ej1/subgraphs/sheriff-ammv4/prod/gn) |
 | 34 | [BrownFi](#brownfi-hemi) | Hemi | Integral 1.2.2 | 2026-07-22 | `0x10253594A832f967994b44f33411940533302ACb` | The Graph 🔑 |
 | 35 | [Alandale](#alandale-robinhood) | Robinhood | Integral 1.0 | 2026-08-04 | `0x16494A80E08Bcb9285D87b67149d7b01774D82F8` | [Goldsky](https://api.goldsky.com/api/public/project_cms6oy9216bwr01wahoyxhk79/subgraphs/alandale-cl-mainnet/1.1.0/gn) |
-| 36 | [Morpheus](#morpheus-robinhood) | Robinhood | Integral 1.2.2 | 2026-08-13 | `0x10253594A832f967994b44f33411940533302ACb` | [Goldsky](https://api.goldsky.com/api/public/project_cm8pwdzcow9bu01xm6gdhatu4/subgraphs/analytics/v1.0.0/gn) |
-| 37 | [KittenSwap](#kittenswap-robinhood) | Robinhood | Integral 1.2.2 | 2026-09-04 | `0xf03875b5Ec5eAc83cab83A6c2ab17844304AA7a0` | [Goldsky](https://api.goldsky.com/api/public/project_cmtligog3luwl01y36sh55iex/subgraphs/analytics/v1.0.0/gn) |
-| 38 | [Nami](#nami-base) | Base | Integral 1.2.2 | 2026-09-13 | `0xf4502A98A15e82D66d28D2381E2F3A407ea45b83` | — |
-| 39 | [Nami](#nami-ethereum) | Ethereum | Integral 1.2.2 | 2026-09-13 | `0xD1Bf4A24DC17Da21410a7b047471E191eA538d43` | — |
-| 40 | [Nami](#nami-robinhood) | Robinhood | Integral 1.2.2 | 2026-09-13 | `0xDeDB80903df19f9dB9b393eb66E07511CB9ABdA2` | — |
+| 36 | [Morpheus](#morpheus-robinhood) | Robinhood | Integral 1.2.3 | 2026-08-13 | `0x10253594A832f967994b44f33411940533302ACb` | [Goldsky](https://api.goldsky.com/api/public/project_cm8pwdzcow9bu01xm6gdhatu4/subgraphs/analytics/v1.0.0/gn) |
+| 37 | [KittenSwap](#kittenswap-robinhood) | Robinhood | Integral 1.2.3 | 2026-09-04 | `0xf03875b5Ec5eAc83cab83A6c2ab17844304AA7a0` | [Goldsky](https://api.goldsky.com/api/public/project_cmtligog3luwl01y36sh55iex/subgraphs/analytics/v1.0.0/gn) |
+| 38 | [Nami](#nami-base) | Base | Integral 1.2.3 | 2026-09-13 | `0xf4502A98A15e82D66d28D2381E2F3A407ea45b83` | — |
+| 39 | [Nami](#nami-ethereum) | Ethereum | Integral 1.2.3 | 2026-09-13 | `0xD1Bf4A24DC17Da21410a7b047471E191eA538d43` | — |
+| 40 | [Nami](#nami-robinhood) | Robinhood | Integral 1.2.3 | 2026-09-13 | `0xDeDB80903df19f9dB9b393eb66E07511CB9ABdA2` | — |
 
 ## Networks
 
@@ -108,7 +108,7 @@ Compute the pool address off-chain with `keccak256(0xff ++ poolDeployer ++ salt 
 | `0x4b9e4a8044ce5695e06fce9421a63b6f5c3db8a561eebb30ea4c775469e36eaf` | Integral 1.1 | [Henjin (Base)](#henjin-base) |
 | `0xa18736c3ee97fe3c96c9428c0cc2a9116facec18e84f95f9da30543f8238a782` | Integral 1.2.1 | [QuickSwap V4 (Base)](#quickswap-v4-base), [Hydrex (Base)](#hydrex-base), [Camelot AMMv4 (Arbitrum)](#camelot-ammv4-arbitrum), [Cypher (Ethereum)](#cypher-ethereum) |
 | `0xeaa3eea3233916c82fe1281a51bd9cde844b7c4673c0714ca0028a57f5634752` | Integral 1.2.2 | [Blackhole (Avalanche)](#blackhole-avalanche), [Supernova (Ethereum)](#supernova-ethereum) |
-| `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` | Integral 1.2.2 | [KittenSwap (Hyperliquid)](#kittenswap-hyperliquid), [Rooster (Plume)](#rooster-plume), [Atlantis (Monad)](#atlantis-monad), [Satsuma (Citrea)](#satsuma-citrea), [QuickSwap V4 (Polygon)](#quickswap-v4-polygon), [Sheriff (Robinhood)](#sheriff-robinhood), [BrownFi (Hemi)](#brownfi-hemi), [Morpheus (Robinhood)](#morpheus-robinhood), [KittenSwap (Robinhood)](#kittenswap-robinhood), [Nami (Base)](#nami-base), [Nami (Ethereum)](#nami-ethereum), [Nami (Robinhood)](#nami-robinhood) |
+| `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` | Integral 1.2.2, Integral 1.2.3 | [KittenSwap (Hyperliquid)](#kittenswap-hyperliquid), [Rooster (Plume)](#rooster-plume), [Atlantis (Monad)](#atlantis-monad), [Satsuma (Citrea)](#satsuma-citrea), [QuickSwap V4 (Polygon)](#quickswap-v4-polygon), [Sheriff (Robinhood)](#sheriff-robinhood), [BrownFi (Hemi)](#brownfi-hemi), [Morpheus (Robinhood)](#morpheus-robinhood), [KittenSwap (Robinhood)](#kittenswap-robinhood), [Nami (Base)](#nami-base), [Nami (Ethereum)](#nami-ethereum), [Nami (Robinhood)](#nami-robinhood) |
 | `0xe4894f29e2491e531db85584561de8b8869774d41313c860cf4089d80a51d8a4` | Integral 1.0 | [Nest (Hyperliquid)](#nest-hyperliquid), [Alandale (Robinhood)](#alandale-robinhood) |
 | `0x28ca930dce4183e0e1f76abe6e52699579ae7beaeab98fac2b94e33c213f7d4a` | Integral 1.2.2 | [SparkDex (Flare)](#sparkdex-flare) |
 
@@ -322,7 +322,7 @@ Algebra **Integral 1.2.1** · deployed 2025-06-16
 
 #### Nami · Base
 
-Algebra **Integral 1.2.2** · deployed 2026-09-13
+Algebra **Integral 1.2.3** · deployed 2026-09-13
 
 | Contract | Address |
 |----------|---------|
@@ -455,7 +455,7 @@ Algebra **Integral 1.2.2** · deployed 2026-02-05
 
 #### Nami · Ethereum
 
-Algebra **Integral 1.2.2** · deployed 2026-09-13
+Algebra **Integral 1.2.3** · deployed 2026-09-13
 
 | Contract | Address |
 |----------|---------|
@@ -773,7 +773,7 @@ Algebra **Integral 1.0** · deployed 2026-08-04
 
 #### Morpheus · Robinhood
 
-Algebra **Integral 1.2.2** · deployed 2026-08-13
+Algebra **Integral 1.2.3** · deployed 2026-08-13
 
 | Contract | Address |
 |----------|---------|
@@ -789,7 +789,7 @@ Algebra **Integral 1.2.2** · deployed 2026-08-13
 
 #### KittenSwap · Robinhood
 
-Algebra **Integral 1.2.2** · deployed 2026-09-04
+Algebra **Integral 1.2.3** · deployed 2026-09-04
 
 | Contract | Address |
 |----------|---------|
@@ -805,7 +805,7 @@ Algebra **Integral 1.2.2** · deployed 2026-09-04
 
 #### Nami · Robinhood
 
-Algebra **Integral 1.2.2** · deployed 2026-09-13
+Algebra **Integral 1.2.3** · deployed 2026-09-13
 
 | Contract | Address |
 |----------|---------|

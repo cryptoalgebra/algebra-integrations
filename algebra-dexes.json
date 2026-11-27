@@ -818,7 +818,7 @@
   {
     "name": "Morpheus",
     "network": "Robinhood",
-    "algebraVersion": "Integral 1.2.2",
+    "algebraVersion": "Integral 1.2.3",
     "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
     "deployedAt": "2026-08-13T11:56:11Z",
     "addresses": {
@@ -842,7 +842,7 @@
   {
     "name": "KittenSwap",
     "network": "Robinhood",
-    "algebraVersion": "Integral 1.2.2",
+    "algebraVersion": "Integral 1.2.3",
     "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
     "deployedAt": "2026-09-04T09:35:21Z",
     "addresses": {
@@ -864,7 +864,7 @@
   {
     "name": "Nami",
     "network": "Base",
-    "algebraVersion": "Integral 1.2.2",
+    "algebraVersion": "Integral 1.2.3",
     "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
     "deployedAt": "2026-09-13T00:40:45Z",
     "addresses": {
@@ -887,7 +887,7 @@
   {
     "name": "Nami",
     "network": "Ethereum",
-    "algebraVersion": "Integral 1.2.2",
+    "algebraVersion": "Integral 1.2.3",
     "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
     "deployedAt": "2026-09-13T00:56:11Z",
     "addresses": {
@@ -910,7 +910,7 @@
   {
     "name": "Nami",
     "network": "Robinhood",
-    "algebraVersion": "Integral 1.2.2",
+    "algebraVersion": "Integral 1.2.3",
     "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
     "deployedAt": "2026-09-13T01:08:24Z",
     "addresses": {
