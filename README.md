@@ -2,7 +2,7 @@
 
 Registry of active DEXes built on [Algebra](https://algebra.finance) — core contract addresses, pool init code hashes and subgraph endpoints, in one machine-readable file.
 
-**40** deployments · **29** protocols · **23** networks · **8** Algebra versions
+**41** deployments · **30** protocols · **23** networks · **8** Algebra versions
 
 > [!NOTE]
 > The source of truth is [`algebra-dexes.json`](./algebra-dexes.json). This README is generated from it by [`scripts/generate_readme.py`](./scripts/generate_readme.py) — edit the JSON, then regenerate.
@@ -54,14 +54,15 @@ Sorted by deployment date. Click a DEX for its full address list. 🔑 — subgr
 | 30 | [SparkDex](#sparkdex-flare) | Flare | Integral 1.2.2 | 2026-01-26 | `0x805488DaA81c1b9e7C5cE3f1DCeA28F21448EC6A` | [Goldsky](https://api.goldsky.com/api/public/project_cm1tgcbwdqg8b01un9jf4a64o/subgraphs/sparkdex-v4/latest/gn) |
 | 31 | [Supernova](#supernova-ethereum) | Ethereum | Integral 1.2.2 | 2026-02-05 | `0x44B7fBd4D87149eFa5347c451E74B9FD18E89c55` | [Goldsky](https://api.goldsky.com/api/public/project_cm8gyxv0x02qv01uphvy69ey6/subgraphs/core/algebrasnmainnet/gn) |
 | 32 | [QuickSwap V4](#quickswap-v4-polygon) | Polygon | Integral 1.2.2 | 2026-04-16 | `0x134c1dBE4860A9cAaf89002574fFe814772D9904` | The Graph 🔑 |
-| 33 | [Sheriff](#sheriff-robinhood) | Robinhood | Integral 1.2.2 | 2026-07-03 | `0x21Fd9aB06cc927E66013e89b045c26b3eDE7bB20` | [Goldsky](https://api.goldsky.com/api/public/project_cmhfvhwp1000mqkp2g91h5ej1/subgraphs/sheriff-ammv4/prod/gn) |
-| 34 | [BrownFi](#brownfi-hemi) | Hemi | Integral 1.2.2 | 2026-07-22 | `0x10253594A832f967994b44f33411940533302ACb` | The Graph 🔑 |
-| 35 | [Alandale](#alandale-robinhood) | Robinhood | Integral 1.0 | 2026-08-04 | `0x16494A80E08Bcb9285D87b67149d7b01774D82F8` | [Goldsky](https://api.goldsky.com/api/public/project_cms6oy9216bwr01wahoyxhk79/subgraphs/alandale-cl-mainnet/1.1.0/gn) |
-| 36 | [Morpheus](#morpheus-robinhood) | Robinhood | Integral 1.2.3 | 2026-08-13 | `0x10253594A832f967994b44f33411940533302ACb` | [Goldsky](https://api.goldsky.com/api/public/project_cm8pwdzcow9bu01xm6gdhatu4/subgraphs/analytics/v1.0.0/gn) |
-| 37 | [KittenSwap](#kittenswap-robinhood) | Robinhood | Integral 1.2.3 | 2026-09-04 | `0xf03875b5Ec5eAc83cab83A6c2ab17844304AA7a0` | [Goldsky](https://api.goldsky.com/api/public/project_cmtligog3luwl01y36sh55iex/subgraphs/analytics/v1.0.0/gn) |
-| 38 | [Nami](#nami-base) | Base | Integral 1.2.3 | 2026-09-13 | `0xf4502A98A15e82D66d28D2381E2F3A407ea45b83` | — |
-| 39 | [Nami](#nami-ethereum) | Ethereum | Integral 1.2.3 | 2026-09-13 | `0xD1Bf4A24DC17Da21410a7b047471E191eA538d43` | — |
-| 40 | [Nami](#nami-robinhood) | Robinhood | Integral 1.2.3 | 2026-09-13 | `0xDeDB80903df19f9dB9b393eb66E07511CB9ABdA2` | — |
+| 33 | [Theorem](#theorem-ethereum) | Ethereum | Integral 1.2.3 | 2026-04-20 | `0xd265f57c36AC60d3F7931eC5c7396966F0C246A7` | [Goldsky](https://api.goldsky.com/api/public/project_cm2cd1yfmmrav01u9b02f69vj/subgraphs/eth-analytics/latest/gn) |
+| 34 | [Sheriff](#sheriff-robinhood) | Robinhood | Integral 1.2.2 | 2026-07-03 | `0x21Fd9aB06cc927E66013e89b045c26b3eDE7bB20` | [Goldsky](https://api.goldsky.com/api/public/project_cmhfvhwp1000mqkp2g91h5ej1/subgraphs/sheriff-ammv4/prod/gn) |
+| 35 | [BrownFi](#brownfi-hemi) | Hemi | Integral 1.2.2 | 2026-07-22 | `0x10253594A832f967994b44f33411940533302ACb` | The Graph 🔑 |
+| 36 | [Alandale](#alandale-robinhood) | Robinhood | Integral 1.0 | 2026-08-04 | `0x16494A80E08Bcb9285D87b67149d7b01774D82F8` | [Goldsky](https://api.goldsky.com/api/public/project_cms6oy9216bwr01wahoyxhk79/subgraphs/alandale-cl-mainnet/1.1.0/gn) |
+| 37 | [Morpheus](#morpheus-robinhood) | Robinhood | Integral 1.2.3 | 2026-08-13 | `0x10253594A832f967994b44f33411940533302ACb` | [Goldsky](https://api.goldsky.com/api/public/project_cm8pwdzcow9bu01xm6gdhatu4/subgraphs/analytics/v1.0.0/gn) |
+| 38 | [KittenSwap](#kittenswap-robinhood) | Robinhood | Integral 1.2.3 | 2026-09-04 | `0xf03875b5Ec5eAc83cab83A6c2ab17844304AA7a0` | [Goldsky](https://api.goldsky.com/api/public/project_cmtligog3luwl01y36sh55iex/subgraphs/analytics/v1.0.0/gn) |
+| 39 | [Nami](#nami-base) | Base | Integral 1.2.3 | 2026-09-13 | `0xf4502A98A15e82D66d28D2381E2F3A407ea45b83` | — |
+| 40 | [Nami](#nami-ethereum) | Ethereum | Integral 1.2.3 | 2026-09-13 | `0xD1Bf4A24DC17Da21410a7b047471E191eA538d43` | — |
+| 41 | [Nami](#nami-robinhood) | Robinhood | Integral 1.2.3 | 2026-09-13 | `0xDeDB80903df19f9dB9b393eb66E07511CB9ABdA2` | — |
 
 ## Networks
 
@@ -69,8 +70,8 @@ Sorted by deployment date. Click a DEX for its full address list. 🔑 — subgr
 |---------|:-----------:|-------|
 | Base | 6 | [Henjin](#henjin-base), [Treble](#treble-base), [Thirdfy](#thirdfy-base), [QuickSwap V4](#quickswap-v4-base), [Hydrex](#hydrex-base), [Nami](#nami-base) |
 | Robinhood | 5 | [Sheriff](#sheriff-robinhood), [Alandale](#alandale-robinhood), [Morpheus](#morpheus-robinhood), [KittenSwap](#kittenswap-robinhood), [Nami](#nami-robinhood) |
+| Ethereum | 4 | [Cypher](#cypher-ethereum), [Supernova](#supernova-ethereum), [Theorem](#theorem-ethereum), [Nami](#nami-ethereum) |
 | Arbitrum | 3 | [ZyberSwap](#zyberswap-arbitrum), [Camelot](#camelot-arbitrum), [Camelot AMMv4](#camelot-ammv4-arbitrum) |
-| Ethereum | 3 | [Cypher](#cypher-ethereum), [Supernova](#supernova-ethereum), [Nami](#nami-ethereum) |
 | Polygon | 3 | [QuickSwap V3](#quickswap-v3-polygon), [W-DEX](#w-dex-polygon), [QuickSwap V4](#quickswap-v4-polygon) |
 | BSC | 2 | [Thena](#thena-bsc), [Thena Integral](#thena-integral-bsc) |
 | Hyperliquid | 2 | [KittenSwap](#kittenswap-hyperliquid), [Nest](#nest-hyperliquid) |
@@ -108,7 +109,7 @@ Compute the pool address off-chain with `keccak256(0xff ++ poolDeployer ++ salt 
 | `0x4b9e4a8044ce5695e06fce9421a63b6f5c3db8a561eebb30ea4c775469e36eaf` | Integral 1.1 | [Henjin (Base)](#henjin-base) |
 | `0xa18736c3ee97fe3c96c9428c0cc2a9116facec18e84f95f9da30543f8238a782` | Integral 1.2.1 | [QuickSwap V4 (Base)](#quickswap-v4-base), [Hydrex (Base)](#hydrex-base), [Camelot AMMv4 (Arbitrum)](#camelot-ammv4-arbitrum), [Cypher (Ethereum)](#cypher-ethereum) |
 | `0xeaa3eea3233916c82fe1281a51bd9cde844b7c4673c0714ca0028a57f5634752` | Integral 1.2.2 | [Blackhole (Avalanche)](#blackhole-avalanche), [Supernova (Ethereum)](#supernova-ethereum) |
-| `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` | Integral 1.2.2, Integral 1.2.3 | [KittenSwap (Hyperliquid)](#kittenswap-hyperliquid), [Rooster (Plume)](#rooster-plume), [Atlantis (Monad)](#atlantis-monad), [Satsuma (Citrea)](#satsuma-citrea), [QuickSwap V4 (Polygon)](#quickswap-v4-polygon), [Sheriff (Robinhood)](#sheriff-robinhood), [BrownFi (Hemi)](#brownfi-hemi), [Morpheus (Robinhood)](#morpheus-robinhood), [KittenSwap (Robinhood)](#kittenswap-robinhood), [Nami (Base)](#nami-base), [Nami (Ethereum)](#nami-ethereum), [Nami (Robinhood)](#nami-robinhood) |
+| `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` | Integral 1.2.2, Integral 1.2.3 | [KittenSwap (Hyperliquid)](#kittenswap-hyperliquid), [Rooster (Plume)](#rooster-plume), [Atlantis (Monad)](#atlantis-monad), [Satsuma (Citrea)](#satsuma-citrea), [QuickSwap V4 (Polygon)](#quickswap-v4-polygon), [Theorem (Ethereum)](#theorem-ethereum), [Sheriff (Robinhood)](#sheriff-robinhood), [BrownFi (Hemi)](#brownfi-hemi), [Morpheus (Robinhood)](#morpheus-robinhood), [KittenSwap (Robinhood)](#kittenswap-robinhood), [Nami (Base)](#nami-base), [Nami (Ethereum)](#nami-ethereum), [Nami (Robinhood)](#nami-robinhood) |
 | `0xe4894f29e2491e531db85584561de8b8869774d41313c860cf4089d80a51d8a4` | Integral 1.0 | [Nest (Hyperliquid)](#nest-hyperliquid), [Alandale (Robinhood)](#alandale-robinhood) |
 | `0x28ca930dce4183e0e1f76abe6e52699579ae7beaeab98fac2b94e33c213f7d4a` | Integral 1.2.2 | [SparkDex (Flare)](#sparkdex-flare) |
 
@@ -450,6 +451,22 @@ Algebra **Integral 1.2.2** · deployed 2026-02-05
 - `0x42F5Ecd6497d42E093dE05BEC73E33CeB82493Da`
 
 </details>
+
+<a id="theorem-ethereum"></a>
+
+#### Theorem · Ethereum
+
+Algebra **Integral 1.2.3** · deployed 2026-04-20
+
+| Contract | Address |
+|----------|---------|
+| Factory | `0xd265f57c36AC60d3F7931eC5c7396966F0C246A7` |
+| Pool Deployer | `0xFe3BEcd788320465ab649015F34F7771220A88b2` |
+| Swap Router | `0x50FCbF85d23aF7C91f94842FeCd83d16665d27bA` |
+| Quoter | `0x69D57B9D705eaD73a5d2f2476C30c55bD755cc2F` |
+| QuoterV2 | `0xB4F9b6b019E75CBe51af4425b2Fc12797e2Ee2a1` |
+| Init code hash | `0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c` |
+| Subgraph | Goldsky: `https://api.goldsky.com/api/public/project_cm2cd1yfmmrav01u9b02f69vj/subgraphs/eth-analytics/latest/gn` |
 
 <a id="nami-ethereum"></a>
 

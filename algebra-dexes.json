@@ -750,6 +750,29 @@
     "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/5JUgNJk47FJRjKRzhZ8JtBpWQA4GyRFzNQFCKNpxkvCM"
   },
   {
+    "name": "Theorem",
+    "network": "Ethereum",
+    "algebraVersion": "Integral 1.2.3",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-04-20T23:32:59Z",
+    "addresses": {
+      "poolDeployer": "0xFe3BEcd788320465ab649015F34F7771220A88b2",
+      "factory": "0xd265f57c36AC60d3F7931eC5c7396966F0C246A7",
+      "swapRouter": "0x50FCbF85d23aF7C91f94842FeCd83d16665d27bA",
+      "quoter": "0x69D57B9D705eaD73a5d2f2476C30c55bD755cc2F",
+      "quoterV2": "0xB4F9b6b019E75CBe51af4425b2Fc12797e2Ee2a1",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "Limit Order"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cm2cd1yfmmrav01u9b02f69vj/subgraphs/eth-analytics/latest/gn"
+  },
+  {
     "name": "Sheriff",
     "network": "Robinhood",
     "algebraVersion": "Integral 1.2.2",
